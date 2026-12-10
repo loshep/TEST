@@ -1,7 +1,7 @@
 {
- "lastUpdate": "2026-12-08T22:11:55.948Z",
- "added": 24,
- "total": 1030,
+ "lastUpdate": "2026-12-10T01:16:15.375Z",
+ "added": 12,
+ "total": 1042,
  "sources": [
   {
    "id": "mtpe-noticias",
@@ -15,7 +15,7 @@
    "name": "MTPE",
    "ok": true,
    "found": 21,
-   "added": 3
+   "added": 0
   },
   {
    "id": "sunafil-noticias",
@@ -43,14 +43,14 @@
    "name": "El Peruano",
    "ok": true,
    "found": 100,
-   "added": 15
+   "added": 4
   },
   {
    "id": "elperuano-sst",
    "name": "El Peruano",
    "ok": true,
-   "found": 46,
-   "added": 2
+   "found": 48,
+   "added": 0
   },
   {
    "id": "conasst",
@@ -63,8 +63,8 @@
    "id": "prensa-laboral",
    "name": "Prensa (Google Noticias)",
    "ok": true,
-   "found": 58,
-   "added": 3
+   "found": 55,
+   "added": 7
   }
  ]
 }
