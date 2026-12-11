@@ -1,5 +1,41 @@
 [
  {
+  "id": "1b8d47e023b713a3",
+  "title": "Canastas navideñas: ¿las empresas pueden dejar de entregarlas a sus trabajadores?",
+  "date": "2026-12-11T00:17:13.000Z",
+  "category": "noticias",
+  "source": "Gestión",
+  "sourceId": "prensa-laboral",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaFBYVVgzMTBEdXpDWkpYQlRRSENlSFNlSWcxOV9OeE1DUnRMTmVnMEZSSjIzZV9EQmJKOEMzMFdhSnQ1WlhlenBoWmxFOVVyQlZQcDZ3Q3JnQUhDMDRIcHpOcGhhYVZSdzh4Q05NVkNsemhGdjZnTnZxY2o0WGJTSUFBaUpadEhNUVh2aUJtUktNYkc5a3V5TktRc05NRlFtMDZPRHhRNVRVWXgwMW5kQnFlVnlPbTRlLWhKaldJTUxMOExjdmhTUUtLUG9VUQ?oc=5",
+  "firstSeen": "2026-12-11T04:07:08.360Z"
+ },
+ {
+  "id": "bf7f1300fbe17ed2",
+  "title": "Reparto de utilidades a trabajadores podría cambiar, ¿qué se debatirá en el Congreso?",
+  "date": "2026-12-11T00:13:26.000Z",
+  "category": "noticias",
+  "source": "Gestión",
+  "sourceId": "prensa-laboral",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY0N1Skc4MFBHeks5bXc3c2dKS3ZDaURFd0U5cmoxVENWaURPR2NaWVhIbmZGbl9NYW9oSUs3T0U3NmpQSTZ5TGdCSUR3U1A3VmU5d0VqZGRlaWVOMFQ4ejY3S3BzTGl1SjlBUEx3dVFDN29iWDc4am5sT1JQbGFxZGRRYTd3aVBoNFM3b3pPX2Y3TTRud0tQQV85aGlQWUQzNXRNSS1YSXR5OXhmSjlEOHdiMUU0WEhkaHhOeW5pbEZPX2d0eDNPcjdXOWx6RFI5cGNZ?oc=5",
+  "firstSeen": "2026-12-11T04:07:08.360Z"
+ },
+ {
+  "id": "b3597acce0a8d852",
+  "title": "Sunafil orientará y supervisará la aplicación de las medidas laborales para proteger el empleo ante El Niño",
+  "date": "2026-12-10T13:05:00.000Z",
+  "category": "noticias",
+  "source": "MTPE",
+  "sourceId": "mtpe-noticias",
+  "primary": true,
+  "summary": "* Sunafil y las autoridades regionales brindarán orientación y asistencia técnica para prevenir incumplimientos y acompañar a trabajadores y empleadores en la correcta aplicación de las medidas laborales.",
+  "url": "https://www.gob.pe/institucion/mtpe/noticias/1485863-sunafil-orientara-y-supervisara-la-aplicacion-de-las-medidas-laborales-para-proteger-el-empleo-ante-el-nino",
+  "firstSeen": "2026-12-11T04:07:08.360Z"
+ },
+ {
   "id": "f40b770a528c75d3",
   "title": "Tercerización laboral: ¿qué debe demostrar una empresa para acreditar su autonomía?",
   "date": "2026-12-10T00:28:00.000Z",
@@ -429,6 +465,51 @@
   "status": "Vigente al publicarse"
  },
  {
+  "id": "52c805cebbca552c",
+  "title": "000468-2026-MTPE-4-12",
+  "date": "2026-12-07T05:00:00.000Z",
+  "category": "sst",
+  "source": "MTPE",
+  "sourceId": "mtpe-normas",
+  "primary": true,
+  "summary": "DAR POR CONCLUIDA al 08 de diciembre de 2026, la encargatura temporal de puesto de DIRECTORA DE PROMOCIÓN Y PROTECCIÓN DE LOS DERECHOS FUNDAMENTALES LABORALES DE LA DIRECCIÓN DE PROMOCIÓN Y PROTECCIÓN DE LOS DERECHOS FUNDAMENTALES LABORALES DE LA DIRECCIÓN GENERAL DE DERECHOS FUNDAMENTALES Y…",
+  "url": "https://www.gob.pe/institucion/mtpe/normas-legales/8916573-000468-2026-mtpe-4-12",
+  "firstSeen": "2026-12-11T04:07:08.360Z",
+  "normType": "Norma",
+  "normNumber": "0468-2026-MTPE-4-12",
+  "status": "Vigente al publicarse"
+ },
+ {
+  "id": "00c4b222b9676539",
+  "title": "000467-2026-MTPE-4-12",
+  "date": "2026-12-07T05:00:00.000Z",
+  "category": "legislacion",
+  "source": "MTPE",
+  "sourceId": "mtpe-normas",
+  "primary": true,
+  "summary": "DISPONER LA DESIGNACIÓN TEMPORAL DE FUNCIONES del puesto de DIRECTOR DE LA DIRECCIÓN DE PROMOCIÓN DE LA FORMALIZACIÓN LABORAL Y CAPACITACIÓN EN LA NORMATIVA LABORAL DE LA DIRECCIÓN GENERAL DE POLÍTICAS PARA LA PROMOCIÓN DE LA FORMALIZACIÓN LABORAL E INSPECCIÓN DEL TRABAJO, a favor del señor CARLOS…",
+  "url": "https://www.gob.pe/institucion/mtpe/normas-legales/8916495-000467-2026-mtpe-4-12",
+  "firstSeen": "2026-12-11T04:07:08.360Z",
+  "normType": "Norma",
+  "normNumber": "0467-2026-MTPE-4-12",
+  "status": "Vigente al publicarse"
+ },
+ {
+  "id": "5273da1a94b31a2e",
+  "title": "248-2026-SUNAFIL",
+  "date": "2026-12-07T05:00:00.000Z",
+  "category": "legislacion",
+  "source": "SUNAFIL",
+  "sourceId": "sunafil-normas",
+  "primary": true,
+  "summary": "Encargar, a partir del 07 de diciembre de 2026, al servidor RENÁN PAVEL FLORES BUENDÍA, en el puesto de Director de la Dirección de Supervisión y Evaluación de la Superintendencia Nacional de Fiscalización Laboral – SUNAFIL, en adición a sus funciones.",
+  "url": "https://www.gob.pe/institucion/sunafil/normas-legales/8914453-248-2026-sunafil",
+  "firstSeen": "2026-12-11T04:07:08.360Z",
+  "normType": "Norma",
+  "normNumber": "248-2026-SUNAFIL",
+  "status": "Vigente al publicarse"
+ },
+ {
   "id": "4039201c759390e6",
   "title": "Revise las principales normas legales publicadas del 29 de Noviembre al 5 de Diciembre del 2026",
   "date": "2026-12-06T22:24:00.000Z",
@@ -657,6 +738,18 @@
   "firstSeen": "2026-12-08T22:11:55.948Z"
  },
  {
+  "id": "a4582e5f739c1a24",
+  "title": "Gratificación ya se puede pagar: Depende de tu empresa depositar hasta esta fecha límite",
+  "date": "2026-12-04T18:15:00.000Z",
+  "category": "noticias",
+  "source": "Infobae",
+  "sourceId": "prensa-laboral",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV0FGUEZxWVJjM3Znd1M0MkhwQURVVjNmM3htN3Jsd2F6SFNDRWJPZmhWdWNvSFU4eUdERkx1aVlRaWFGU01GLVAyR3lWcjIzWFJNTVBSMjEyUHdFankxdTVQSTlWUzVab3dWSzlUczZKMEsyY3Yya09RQVZCUkIzTjdHbEFSQWpBc1VJUU1ocXhQVUZOa255QndRU3V3SVY1NGJTNk11T1MyNVB0ZlJOOXBZN2w5Zno5XzA3ZEU2cFRGZWpUbVFF0gHiAUFVX3lxTE1yaHJZWmR0aEEyek83YXlob2ZJVHZ6NlZwU3ZKWXF3R1pHS3lIS2trZjBnUC0zUFBxQWxORHYxemNabDFIMTlQRE02a2hkdkVDNnpRX1VJaHliRWJKQ1ctNTJObUR6aGN4c2RvVEZKamFwTzU3cWdLbVlHanFCd3VIVmtxT09UM2VPQWN0VGZzTnZGc3ZreGZSSWJNVll6YWhfZnQ0Njd4WWF0Y29adWZZTE1zNmZpNEJ3dXBVN0RFRWJNUkF1RU9DZnF3NnpHWnNIWDZscTFoQ3NaTTJzZHJoNlE?oc=5",
+  "firstSeen": "2026-12-11T04:07:08.360Z"
+ },
+ {
   "id": "2563ca471b94a353",
   "title": "Ministro Sheput: \"Para reducir la informalidad en el Perú, debemos anticipar cómo cambiará el trabajo y tomar decisiones desde hoy\"",
   "date": "2026-12-04T18:02:00.000Z",
@@ -691,6 +784,18 @@
   "summary": "Consulte la fuente original para el detalle.",
   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT0tYSHB0MkVlNHVHMndva3J4NTNRSy1NV0lIWHlIaTh6cVBpZkFqMlpfVi1CTGpQdEI3azlCMWtzdVRFNE5VMEF3TkNYZUswT0VtOGQyekg2TElkVHN0c3UzcklRQnlueEZ4T3d3WHZaTW5hWUtIVU0xeW9JSWJMb1IyeFo4YU5CeE1Xbl9NY2liaHhDNEM3RmdDb3M5WHExTnk5QkpJSnMya2dWcGdPS0VVU2tBbDBiaVlISmF1LUUzMVNLZjhoNHdfNTBjSk1TZXJjSHdhUVlEV0k?oc=5",
   "firstSeen": "2026-12-04T19:35:07.280Z"
+ },
+ {
+  "id": "f84fc7d0546edda5",
+  "title": "Elecciones regionales: trabajadores podrán recuperar horas o acceder a descanso pagado, según el caso",
+  "date": "2026-12-04T13:49:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-laboral",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeFpGcGQ4UUk2aldMUUNSSWZCdjMyaDlrVGFHY01QZ0dnY2VyNDBYdDEtVkdTcm1XWUJPckIzN1FOVnZRQy1nLXgzMGhsVllBVGpqUXgtbUcxNThlZmdvd1lfU05NbHdNbWltaGVUWUdZVnRoX0g0aVc2VTI5WXJnM3lTQ3p4cm5fdmRtV2RRYTNOOERKdW1saTY4T0tvUW1vd3R2Rzd5YzZ0cGFpYlhhbF9wQnRLazVMcmhQVDdsTmhpM2x2M1FhSi0zM0NUT0NpYmgyWmxB?oc=5",
+  "firstSeen": "2026-12-11T04:07:08.360Z"
  },
  {
   "id": "0c769cc56f5942ff",
@@ -1380,6 +1485,18 @@
   "firstSeen": "2026-12-03T13:05:16.214Z"
  },
  {
+  "id": "d6f5249e22c450ba",
+  "title": "Gobierno otorgará S/ 300 de aguinaldo a trabajadores del sector público: los requisitos",
+  "date": "2026-12-02T08:00:00.000Z",
+  "category": "noticias",
+  "source": "Gestión",
+  "sourceId": "prensa-laboral",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1ZBWURoT1dKSWFJbVd2dG5tSG1CNmtCVzZJdWFXOEZuNlZVWTJKejlKWUY3UThWWVpuQUdqbE1EV0s1WUdTYTY3ZThKS2F0ZG1kRzJsZHJCeEszR2pQMXdQWnNCX0o2a3JaM2YwV3NIUEV1X1BGczFqT0gyQjFhRVZzNmZ2dUZEemlYbWlXMmZZMDNSREVEU0xXNlN6dUlqQTdUNGZvRzJLWlFhQUN3SWNaSUU3Rm9ocnc?oc=5",
+  "firstSeen": "2026-12-11T04:07:08.360Z"
+ },
+ {
   "id": "7aaa6c2467771bed",
   "title": "Decreto Supremo que establece medidas laborales ante las consecuencias del Fenómeno El Niño 2026-2027",
   "date": "2026-12-02T07:17:26.000Z",
@@ -1951,6 +2068,18 @@
   "summary": "Consulte la fuente original para el detalle.",
   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wdnUxNTF1akoyWW93UWFKd2R3TDRTRWVVLVpnVXV5TndEQ2ppQnBhWUZ3NF8ydE42eUk1MTBZTUsxdFVtTENSMzJ4X2RBUnNqZl9kb3VNWVNGOTBEcXI3Ui1lTGZuZw?oc=5",
   "firstSeen": "2026-11-29T18:59:08.000Z"
+ },
+ {
+  "id": "ed9a058f4949834d",
+  "title": "Ministerio de Trabajo aprueba lista de microempresas que recibirán 100 soles por empleado formal",
+  "date": "2026-11-29T08:00:00.000Z",
+  "category": "noticias",
+  "source": "RPP Noticias",
+  "sourceId": "prensa-laboral",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaVVQNWt3ZEFfYjllaEl2UXlheURLaHZ2S0dVQXRQOUVBWG1EZUtwR3dKNlNWSlk0SEp5VDlIc2NmOVZTVEJjZHlsd1dMRjZBNU1kbUIyaEZEQlNlVlp4amVHVThSZTl0eFUzV3RDWUNuZFVKY2g0Z05aLV83bVh2RzlXVXhsVnY5SnFKcHo4SGxPSy1WZnZSYWJyanc2SFFJc0g0THhZTWhmVEhkR0lxdTQtdEF4ZzU4dW5TYW8wS0lCN0RJQ2t3TUpicXJDTEhiYlY0dEZtZGU3aTNsUl9ZdQ?oc=5",
+  "firstSeen": "2026-12-11T04:07:08.360Z"
  },
  {
   "id": "49ded57edcb7f5a6",
