@@ -1,5 +1,296 @@
 [
  {
+  "id": "310c605cb2e43ed1",
+  "title": "Ministro Sheput: “Gobierno propone reordenar feriados 2027 sin reducir días de descanso y generar S/ 242 millones en beneficios económicos\"",
+  "date": "2026-12-16T18:59:00.000Z",
+  "category": "noticias",
+  "source": "MTPE",
+  "sourceId": "mtpe-noticias",
+  "primary": true,
+  "summary": "- El ministro Juan Sheput anunció que el Ejecutivo presentó al Congreso el proyecto de ley que mantiene los 16 feriados nacionales y plantea trasladar siete de ellos para mejorar la productividad, impulsar el turismo interno y favorecer el descanso familiar.",
+  "url": "https://www.gob.pe/institucion/mtpe/noticias/1489174-ministro-sheput-gobierno-propone-reordenar-feriados-2027-sin-reducir-dias-de-descanso-y-generar-s-242-millones-en-beneficios-economicos",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "f848e0c166b1afef",
+  "title": "¿Trabajas en la calle y bajo el sol? Conocelas leyes que te protegen",
+  "date": "2026-12-16T17:55:55.000Z",
+  "category": "noticias",
+  "source": "El Men",
+  "sourceId": "prensa-laboral",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQa3lnREtxMDFEZEJZX2wxZFFyazd5UjRVYlNza1VPQnRraVJOaEpxM0hEN2dNekJJcHpnV3Uwb3FwbW1Id3Z5QXQ5MTl1WEl1cUt6dE5qQnE1RVpORTI0djNzTllkZDU5amJQeDIyS1lKQ3p1Znh4SENlMmVsMllFcmxGWmhiNk80NDl2WA?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "2c91e1710291ee50",
+  "title": "La aplicación de la Ley 32535 en el Derecho Laboral peruano: ¿del reconocimiento formal de la igualdad a una efectiva igualdad de oportunidades entre mujeres y hombres?",
+  "date": "2026-12-16T17:54:06.000Z",
+  "category": "noticias",
+  "source": "LP | Pasión por el Derecho",
+  "sourceId": "prensa-laboral",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPN25BYThJeGpzTlFCTFl4czNGNXdHX2FfWV9kTzQ3VXlZQ24xVEk5aW16UWdjS3EwVDJwanVRZDlJTDZLZjdQNW0wTk1IUm5wWldLRjFLYUZPT09YVGh6TzAzRndza1VTeFdjV3hrNUd2dzZsSURfRW5JSG1ab1RxZDlqOXpLdjYxSHl5SW1WeWFkcWIzLW5OdVJsM0VhTHlSLUpxbnVWc2pCcVNnUWVfbl9yaEh0bnRnbWJzNlNZSE15RUtmTXFpa0R4d054cUZ0YnNPUGtVTkpHWTF3Q3lBT3RFMjVsYjJ4OGdNOXhOS0ZJX1AyWkhBV3ljU1BHQ2hFWU9vcG1IeHhlUG5jMzh0cXZBQV82QQ?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "f8729c5ade6d9cb7",
+  "title": "¿Comisión por sueldo o por ahorro? Conoce las opciones que tienes para pagar en tu AFP",
+  "date": "2026-12-16T17:34:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeFJkNnJnNHA4T2t0M01WSURCdnFSVkJHUXZickIxTmNiWExSa0JmM2tUT0hlemRpYWpFaHlwQ1ctS1BueEUya2wzZU54M3Z3cFBLT0dPd0otYzhOLWhSYlhiZzhhWnp2cmN0S2M4VmhTWnNkUkNlZTRSZHBXM0FIVU1zcG5BODRqNE1Yb0lPbVVxTzFZbTNiQm1CdHBpVG52MjlaSldhWWtIT3hTNHFzVWRwemw3ZVIwbGwtYg?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "371ec628c22ff4ce",
+  "title": "El Niño: MTPE contará con datos de cada región para reforzar la seguridad laboral",
+  "date": "2026-12-16T17:08:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-laboral",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQkhuWWM2Y2xTZGNQTktOTVZ4cDcxekR4ZWdsRlVENVpwTU9KVlp2cXFHYWVsWDZGNWpCYldfeWoxeTBSYnhTVGMwVHhTTnYycWhtWVlreEx3SExPWmhsc0VyY1JaZFdURWFkZThneXAwX3RiLTFiQ0ZxX2plYVhnOTNsMXlvSW5zTHhCU2x4VDRVZ2VTTlBvQk5nN1ppbFhDdGFlNlBtUUhtSXNCdTkwVUk5WFJRalk?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "18ff11af2ae31787",
+  "title": "EsSalud anuncia que en enero superará las 1000 camas de vigilancia clínica frente al dengue",
+  "date": "2026-12-16T16:56:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUXFTWmtEcGR2MDN1VjlnMW01ZzYyckFYZWluRklZVmc5aVVhOV95VlhDb3ZyOFJGWnVWVDlUNmRsb1lJYUNOLVpDZ0xMNWU0aEltM0JST2tLMGlaTXI2NGQ4blJCcS1XZG45dzVzSVQ4YW02aFRXQlJ2cEZiWDkwMVk2U2phazZHZTZLVUJIY0hzNUNQOS1RZmJnSVktT21PbllhR3RVTmZBTHpUbW9leVduVGs0RkswSnI3RFZzMEc0MUhZUVE?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "1c0538ca30f32739",
+  "title": "Usuarios del Metropolitano ya pueden recargar sus tarjetas con billeteras digitales en seis estaciones",
+  "date": "2026-12-16T16:38:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNektkSTFJdklhUDBPU3lORjlITzk4VE5BYkxYNUFHT0R3Xzh5alh5WVd6TUdCU0pmNkRIdzEzQzRSaTJTeDJadVhaNXhjMnp4Y2VsQkRDbVhNWkw0bjI0aWltV0JCVFZZbmt5Q1dJYzhzTll4eUZNc3BMRGZkVC1jSldIc2tNcFI0OUxtZGd2Unp3QjAtd042N2RlY1diRTVTUVlpXzY4bUdCa0NhR0doZHVvcVpBbm42OUtBOUU5a3UyN0tkVjFsbkM3ZXlnTExnZTBJTg?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "3af0ec64c7c673ac",
+  "title": "Transportistas pueden acceder al descuento del 90 % en multas de transporte hasta febrero de 2027",
+  "date": "2026-12-16T15:17:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbnhrS0RxRm8tU0R0SDdkZUxiNmtscldvQ0dmZVJ3NGZXd1hiX2pkYUdic005bF9EX1NqNTdaN1NmNjc4VXhkT01pUlh6TkJtejcxRkZ5ZTlRODQzdnRVeXQ3VVZiYXdrWFQyN1JieEQxY2NWYnczT0VESzNFV1NJRmc4dDl6c3o2UnRkV01naWxYc0w1SUxsT00yMlp6ZEtmWWRac2d2Yzhra2FpQWRaZDRhYmh4YnowT21YZ3M4anphdy1kNlFiQ3A4Zw?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "2e7a3982c8b88dc5",
+  "title": "El Peruano te informa: consulta aquí las principales normas legales de hoy, miércoles 16 de Diciembre del 2026",
+  "date": "2026-12-16T13:40:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSFBZTjNkME5kQTVtZHdpV19ZekE1VWhTT2VFcVNObHdNSU1yWEV4UTBaOF9pcmpvTXRReHAxREFnY3MwUGl6RFlPbTI0dXY5YUYyRkwtY2l2T0xteWRXTnJxWl80VlQ3VWNrMXNSLXl0aEo2VUNrc1o1ZUh5cElwSmc1ZE9jM2pseWdVZERWRVdRdWhTYlBYanJ0TnFnaU96Z0RwMzlaLTZ2WlhUSVJ2TnRhUWczXzFRR3Y2SHJ0YXR2RXlERHV6OW9PbVRvSUhhem9nZmo4a2s1TlRmNHY4TG13?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "927bbdb5eda6087a",
+  "title": "El Niño: MTPE aprueba cambios a la Política Nacional de Seguridad y Salud en el Trabajo para reforzar la prevención laboral en las regiones",
+  "date": "2026-12-16T13:16:00.000Z",
+  "category": "sst",
+  "source": "MTPE",
+  "sourceId": "mtpe-noticias",
+  "primary": true,
+  "summary": "- Con datos de cada departamento, el Ministerio de Trabajo podrá identificar dónde reforzar la protección de quienes realizan labores de alto riesgo y orientar a las empresas para prevenir accidentes.",
+  "url": "https://www.gob.pe/institucion/mtpe/noticias/1488960-el-nino-mtpe-aprueba-cambios-a-la-politica-nacional-de-seguridad-y-salud-en-el-trabajo-para-reforzar-la-prevencion-laboral-en-las-regiones",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "06cd730b58399e10",
+  "title": "Seguridad y salud en el trabajo: MTPE modifica instrumentos de la política nacional al 2030",
+  "date": "2026-12-16T13:15:00.000Z",
+  "category": "sst",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX0Rsd3pXN3poSHRRMGFHQmhPZlJKMXlFOF9rbnBRSDN1TXhKamNEdjVaaEx5eHpfRV83RnFFSUJYdTJweHNyY01qaFZzR2ZoTlJTVFZhdWFMV3J1VHRoZUxRc3AtdU1jdFotTEFRb1hpUTJROG1WQlh5V1M4V0JIVEI3YXlTN3dpZzQwS212eW9CQmlfb05FUmNOMmR6WEFRRS02YnlaYmxBR1Z4R2t3VDhURG11Sjg5TVBVZHp0Z05qLWJs?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "14593721904b76a7",
+  "title": "Fonavi: 50,323 beneficiarios integran el Sexto Grupo de Reintegro que cobrará desde el 17 de diciembre",
+  "date": "2026-12-16T13:09:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQam4yQkN1Z2YzaHQ5MEtSQmhmdVRlLXdfaVBxaU9uQmtreFVPTWtjQWJ2S0ZOQjNyOWJ2VDY5RGJKYWxYUk9EZHBqOXdzNzNKTU1PT3djdTNPbVVRR19EQm4tdnVCOE1SdXkydDhrOVZwSzZ2V1dEXzIwX1Z3TU9BOE4wa2lCaFlQdUx2RkdoeVFpbkg2U1ZoX1Q5YlNRYVpQSUxfb0hTQV9tQTlPZVFNUFNpakwzLXVOMTJuSU5nNXJtbXh1RkU2TlRkdzZIbmFqaUE?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "cd445d1a8adc8c6f",
+  "title": "El Niño: MTPE aprueba cambios a la Política Nacional de Seguridad y Salud en el Trabajo",
+  "date": "2026-12-16T13:05:00.000Z",
+  "category": "sst",
+  "source": "tvperu.gob.pe",
+  "sourceId": "prensa-laboral",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa3FXUmptc2dDazVNejdxYzJFcHM4N0FEcHh2R2tXUHB5d3hHanVuRHhHRVcyWXN3ZkRwUVRiOHFYNjZEdlpiSGFocnB2QUw3STR1WlBrTjJxTnUtR3g0bkhFc1gzVlhQcGh6OVpJRmd2TVQtMU5YWVhwQlAtRkhoZkdFSGJjdnlMZVl4VDY2SkxGOVBWX1RtR2w4LTZCS1VERG1vaEFtall5WE1MOGpIdktzbmdUb0RwbnhBZA?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "19e272213b0dd2ed",
+  "title": "🔴🔵 El Gobierno presentó una propuesta legislativa que plantea modificar el régimen de descansos remunerados por feriados nacionales. La iniciativa establece que siete feriados se trasladen al lunes posterior, mientras que otros siete se mantendrán en sus fechas originales. 🌐Más información en: https://www.exitosanoticias.pe",
+  "date": "2026-12-16T12:19:45.000Z",
+  "category": "noticias",
+  "source": "Facebook",
+  "sourceId": "prensa-laboral",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNzNobGZJUFBwNUk4djdzSmp5d2ZoQndCalE3VlQtOTU0WEYtNHloeTlhZkVVMHZrWWZBbjJadXRXUnFCWUVwYTZaRW1jSzFJbFpFbDVIR0tSM2lsUkpfTGUzSldjQjRvOU8yZUJhQzBKZENiV09qc3dBWFg2THlHSi02Q21OUzdqTW03U2tvSGl5RkEzVE14eU90UlVrNnFKS203R3Z6ZWFZSC1IZ0dFZnJGNHIwaWFwMEhrd3R4aEVOakRRd0VxazRaQnV1VU8tekRrazJ1VU5meXU1UERKXzRvZjhVcnhscFE?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "2ebf83b6e0a2218a",
+  "title": "Gratificación diciembre 2026: qué es una empresa de ley general y una REMYPE y cómo calcular el monto según la normativa",
+  "date": "2026-12-16T11:41:00.000Z",
+  "category": "noticias",
+  "source": "Infobae",
+  "sourceId": "prensa-laboral",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbGZ5N2pjTjJpdWdGdFVnd3ZUMl85bUcyWExMV1JrLVhWbHhsM2Y4SFRDMV9NbkpOWGZUWkpYREthY2ZTWkFzVjItN1N5UGlSbnBEXzRnNjRfaFVoYUpGekVNb0VXdjl2NWZZWXZnc0wtMkZQT1lWaFhRMUFDanZJT2hfLXd1M2xKelJHakdYdndVQTZrS0k0VEllcF8yZ0N4cDQxaG5VQTdUNWVMRy1odklYN2NvZDlXYllsSlJmcmlOYTViNzdSSmRUUnpVZWppa05sSXFnejlmZm1CZGZkSnVVQVlkSkVXNEpadlJ5YVFHQdIBjAJBVV95cUxNTkV2ek5UWW91VTFYQjU4am9oOW13bDNNd1AzSUpGUUpGY2RFMHQzVlp6cDBhZVBsZVk2MWYzdXN6Z2tvTy1vdjlhZmNGSG9neGh2dWJ5YTVIYVNfQXhzNkx4dXczd3FSMHc2V25lMGJyMG40dFp6N2JDSUlqUDBsVVNqWUcya0wtbFRoX2dmam9fNEJrQ2l5bDFvUl91M21GMlBnNDFEYk5QVnFtdXlpRXBzN0tLMEpWUC1BTUtXbDhsMTZpTHk4eEVIZ1JJeHBHOHgxWTZEXzgzNk1taTJQaC1vZ2Flem9RTGVoVG9rUUZZVnpabmR6NG9acnlqdmZWZV9ha09kT1JMOTlY?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "9c5d8aa268c38e21",
+  "title": "Respuesta con mayor rapidez ante desastres",
+  "date": "2026-12-16T10:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVnZ6cG9zQjJ1Y2NQdGUwWHBRY25oMzE5SUtyVjNWWGl1REFWR3B1TDd4eGJnQThNVTlNSHliWmt3TGVfRWZqNVN4cUR0X0FicjlpYUFpb1ZIY00ySHRoUkMyNFpvbzRIMDJxMUxGZktYS2J5SEhoMlllSUZiWDJ1THlyZDQ?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "3a99be3298d1ff56",
+  "title": "Memoria hecha cerámica",
+  "date": "2026-12-16T10:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3eDFlaXQtSVJVVDVnRDBoTW1uTWlWSXoxdDg5eTJ3OEtLSFNYQVE5dEoxLWExNHE2R1J2NmNZbzh0Ulo4WHNuTXR3QVhUMnJsMkpyYkxYMk1FOG85THphd3ZCQW5CZkZVT1E?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "f28e464b2f6d9291",
+  "title": "Llevarán más gas a las regiones",
+  "date": "2026-12-16T10:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZNGphaU4yR2NKR0hwVGtELV9hQ3dwYUhCRTg0MHBIVUpCYlJReldZUzd6cGZITWVnMkMtalJ1ZGItV2JkRnIxVmdYWG9nZkt0WHIxZDlvSGJzQ0NUWGpDSW0tMTAtcmZ1TUs2UkxtQjdtSGZCZ1E?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "8e66d910bfe033fe",
+  "title": "Regreso a casa",
+  "date": "2026-12-16T10:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vYnE5SGx1MnFiRTlMS1hkS0x0TWVia0tjSVVTdEF5cjZQMDJaNkdIeWtpMmowWGZBRG45VjNIUFpHdFZpWlVLWFFXZTEzTTFmLUg4M0oxcDg1MTJqQUFJ?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "876b9d0ebb0c3490",
+  "title": "Presidenta destaca vocación de servicio del Ejército Peruano",
+  "date": "2026-12-16T10:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdEp6TW4xdDRYYnNHMC1JV0otODNGUXRKZzRvYjctQkJ4M3ZTZGtNLXE1VVNqanl2SWRyeGN2SmhwQ0xQX2JheVpXNDluMG9DcnE3d3BnTEg4eFpWWkgyME1jME5BVzdNcXhmQW9DbTZWb1FuTnJiVEx1MnFwcHVWTlZqbmNtSEt6d3B0MjlkVVVOdzlTMkhrSTFyeU8?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "9ef7344b8727c30d",
+  "title": "027-2026-TR",
+  "date": "2026-12-16T05:00:00.000Z",
+  "category": "legislacion",
+  "source": "MTPE",
+  "sourceId": "mtpe-normas",
+  "primary": true,
+  "summary": "Se autoriza la transferencia financiera del Programa de Empleo Temporal “Llamkasun Perú” a favor de sesenta y nueve (69) gobiernos locales, con los cuales se han suscrito setenta y un (71) convenios con el objeto de financiar la ejecución de igual número de proyectos de inversión (PIR-09) en los…",
+  "url": "https://www.gob.pe/institucion/mtpe/normas-legales/8943284-027-2026-tr",
+  "firstSeen": "2026-12-16T20:08:14.951Z",
+  "normType": "Norma",
+  "normNumber": "027-2026-TR",
+  "status": "Vigente al publicarse"
+ },
+ {
+  "id": "453ecae4afc3cbf8",
+  "title": "Gobierno trabajará con las nuevas autoridades subnacionales para anticiparse a los riesgos",
+  "date": "2026-12-16T03:52:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbnROOHlxb3BFMzd3N01xVlBqU1RFY2NzYzFkcjh0YjdvU1RRbEg0X2w1WHdya1NPTlU4UEdCTlJnRElaVjBRbGVTNENLaTg1bFNvSlBmUjBnVnNrWFlLS1hfVGd2dDFsVF9DdnZvSzVUYkhZTl8wZDZILXlBS1pmY2U0OFYzRURJVHBSSEhHRDdaYUlIQnNJVDFKNW0tWk5oMHFhQjZJWGxaSGJENUg5NFpMQ0paQnZ3TTJ0aW4wZ3dkRkVI?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "d75798bfd02021f3",
+  "title": "FEN: Sector Vivienda destina S/20 millones para bono de emergencia para damnificados",
+  "date": "2026-12-16T03:35:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNXzVuZndwQjhnLUNWWlppanFjZ202S1NqSl9WN0REWWFabkxieUVlX3Y0N3kwdF83YXBtdnNpNDdZRWl2QU11NHRNZlFTRlNENTZJa0lSVHBQVjRUaGk2cElubW1mUEg1eDhaZzl5a29mUmNYeUF2eTFzYjhldU9NbWtQbERULXNSaUZUZmtEQmZMWWtZVnp6U0F1WFFHUDlkMDBac01ETkNxNWFad3FBSU5feXh3Z0Q2SGc?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "7ec85b93a61eb587",
+  "title": "Gobierno plantea trasladar 7 feriados al lunes posterior y mantener otros 7 en sus fechas",
+  "date": "2026-12-16T02:51:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR3pHN0l2cUgzMERNWlZVV0Rqd293VWNIUkFFS1l4OGdWcDVPaHpDMjNtNDBFWmRna3NETjlRZWxlZUNJRC1ZQVdDcXA4dnhoRHM0MzkwN0dhQmVGQVIxQm01b3cwbkRxSjg1NUpwWWZsSktiUzU3TDc4Y09lWm0wZGdlOUhXLXhzUkZuelpUV3V6YnlIbnJUaC02ZUVlM2JKOTRSWklzeUJEd2JOVnRudTg2Rks3UWZTTjgxQndNb1lySzA?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
   "id": "67d3896f8d5a71a2",
   "title": "Aprueban modificación, incorporan y retiran fichas técnicas de indicadores de la Política Nacional Multisectorial para las Niñas, Niños y Adolescentes al 2030 (PNMNNA)",
   "date": "2026-12-16T02:40:01.000Z",
@@ -22,6 +313,30 @@
   "summary": "Consulte la fuente original para el detalle.",
   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94Q2FNeE5MRU5WUjMxQVdKemlVYjNqRDl5SFpTMXpYSjE0OGNMTUR4Q1l5SVhKVDlHLTZfQlRFbkJPNTZNXzl3dzlMdUdpTDl5aEtZa3E0QlV2ZjQ0WVVpT1VXbVFDQQ?oc=5",
   "firstSeen": "2026-12-16T04:55:47.157Z"
+ },
+ {
+  "id": "7e0ae438b7cec7f9",
+  "title": "Ministra Cáceres: “Queremos un Perú con mejores estándares de seguridad y salud en el trabajo, sobre la base del diálogo”",
+  "date": "2026-12-16T02:40:00.000Z",
+  "category": "sst",
+  "source": "tvperu.gob.pe",
+  "sourceId": "conasst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcXFTdzRoOUl0b2RzYkNxWEk0N0MtdlRUYWkxSDZmWVI1QnFqM0hycEJoMWVWUWE0Y29YdFZzbUtIQ2w1c2ljNXlwRTZUS2ZBUGkwMEZzcF9ZaGpaRTQyT1l0RHhWTFk5Ti1IakowMjVpOUUwaFdrZ0piSUVtZUlsemFaZ3pkdXVZLXRGenN4RWFENnh6aHZlaGZWWDNTUmFqTFlyazlENThQamVKVmJEM21fa2VocGhuZVRLN1duUU0?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "ae2ed21b1da60539",
+  "title": "Titular del Congreso propone al presidente de Diputados ampliar legislatura para ver caso de Heber López",
+  "date": "2026-12-16T00:41:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRnd1ZWpscWJrVmJwS1VmUHE5Y3RCM2hlWEZlRTBHb0Vlb0l2NURkNW1pT2NhWWZwOERQeExmLTFJOE1ZcUM3SnZoLS1hYVFMb0NCYTRmVGtEZDNCVEdkb3h3eFdlTVJ3SllEQ0ZpN3RfNXFERHZ0ZFNXSGc4SUJ1MmppME9oRzk1UzBrMDBudmQwd1d0OE0yblZPN0hoRkVzQXd3M3hFUFg2aFp0bmNTdURJeThvOWFyR0ZPemZYU1FsQ3dWZWJNMW8xMU1pWklLTE9BXzJaNA?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "26743e990e1d654d",
@@ -72,6 +387,18 @@
   "firstSeen": "2026-12-16T04:55:47.157Z"
  },
  {
+  "id": "0db6e6e50ed4d371",
+  "title": "Retiro del 100% de CTS acaba este 2026: Empresarios están en contra de ampliación",
+  "date": "2026-12-15T19:07:00.000Z",
+  "category": "noticias",
+  "source": "Infobae",
+  "sourceId": "prensa-laboral",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU2x6R0I4NjdCNS1rYzMzNDd4REZUeUgyRFQyMGVyRzA0d0dwNEdWTUZXRy1qYlNVMFgzdzAyaFBMX2NFRmhNdHByU216SUZtN1k4TUNfaXpXMXVuUjhtQ252ejl2Zkd2bzByT3Q5OW5lenJzTFBvckYydnFhTVlCc0V2eFVKMjl0OTlZcEZnMmx1SUlEQXF1dk9rQnhwUzRQLTBhX20zWVh1OE5la05yc2MyQjd1dTBfcW5WONIB1wFBVV95cUxPNWhuYjV5N1dqaFZNWHdlWHFzQVZKcVBQc3VqMl9jZC01U01MSDRmRHNQbGdSdDEtUFZEUHdaM2hkRERLSExtcnRRVjBhX0RvTDZvSVA4dExtaEJoWTJ3ZnZ1Z1BzYlJNcG5ZRkhwNFJWdFVmRU4xSU1ndGdMbFRJMzEtMW1oZG8zVkctYk5iMHBKTFZ2T19xdjc0UFBsRVZjSGdSemdBYUdDN2syZ3JjVTBieGJGdFBSVndkbXE3ZFpZWGh4Q0UteTNNMW1qSC1YOWxvTk9QQQ?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
   "id": "c2ad0cf8aa383098",
   "title": "🔵⚪️ El ministro de Trabajo, Juan Sheput, inició coordinaciones con gobernadores regionales electos para ampliar la fiscalización de Sunafil a las microempresas y garantizar los derechos laborales. Lima Metropolitana, Arequipa y Tumbes ya cuentan con es",
   "date": "2026-12-15T17:02:59.000Z",
@@ -94,6 +421,18 @@
   "summary": "Consulte la fuente original para el detalle.",
   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRVV3Y3Jnbl9TTVBieFMxekptMC1QSVFTMXQyUjlqQ1Y5b2prLTB6MjBVR1JIMjd1N2RDTXdQNUlQaUNlWFg2MFNaTXY0TEplUmx0UnV4a2xZSTFYUFJNMFJiVXZoNENwWk1BbjNSLUNaeU5OalN1QTNSd05oMnlCVVlNbWYzUlI1dVk1S3BRN1MtVXpJTmprV3RyeHpZSWcxR2U5NzRHX0ozS0xRRVV0R29Dc0M3NWIzSmwtZElpbnBOU3B1Smk4WERR?oc=5",
   "firstSeen": "2026-12-16T04:55:47.157Z"
+ },
+ {
+  "id": "41b22ca374f15f90",
+  "title": "Mincetur impulsa competitividad del Corredor Interoceánico Sur desde Madre de Dios",
+  "date": "2026-12-15T14:10:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcy1iZEhtLXhWWnlYTXQ0aWdLblBXODhCOXQxVnJ0TFZ0UUM1bDJNSktQdzU4WVM4Z0FEaEg2VUJvZ3ZiaW9jT24taDk2WHFOdVVoNGl4RkczMWIwUnFaMUNKOU1Ud1NJZXEzU0NxSHFUN0N6QmloMHRNaThDSzZBdFdmWExYY1FlWkpKaHlmVHJDRjRYcXVvZVk4NjJFQXhURzJaV1VzTURFV0NkWmdpelJkcTduQ1dQREE?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "e986611e0b0a240b",
@@ -177,6 +516,51 @@
   "status": "Vigente al publicarse"
  },
  {
+  "id": "5a3984cfde9a738c",
+  "title": "391-2026-TR",
+  "date": "2026-12-15T05:00:00.000Z",
+  "category": "legislacion",
+  "source": "MTPE",
+  "sourceId": "mtpe-normas",
+  "primary": true,
+  "summary": "Designar al señor JAIME FLORENCIO REYES MIRANDA como representante suplente del Ministerio de Trabajo y Promoción del Empleo ante el Consejo Nacional del Servicio Nacional de Adiestramiento en Trabajo Industrial - SENATI.",
+  "url": "https://www.gob.pe/institucion/mtpe/normas-legales/8943081-391-2026-tr",
+  "firstSeen": "2026-12-16T20:08:14.951Z",
+  "normType": "Norma",
+  "normNumber": "391-2026-TR",
+  "status": "Vigente al publicarse"
+ },
+ {
+  "id": "96c901d9fbcd1af2",
+  "title": "390-2026-TR",
+  "date": "2026-12-15T05:00:00.000Z",
+  "category": "legislacion",
+  "source": "MTPE",
+  "sourceId": "mtpe-normas",
+  "primary": true,
+  "summary": "Designar al señor JUAN PERFECTO MAYTA TAYPE, Jefe de Descentralización de la Oficina de Descentralización de la Oficina General de Planeamiento y Presupuesto del Ministerio de Trabajo y Promocion del Empleo, como delegado suplente del Ministerio de Trabajo y Promoción del Empleo ante la Junta…",
+  "url": "https://www.gob.pe/institucion/mtpe/normas-legales/8943060-390-2026-tr",
+  "firstSeen": "2026-12-16T20:08:14.951Z",
+  "normType": "Norma",
+  "normNumber": "390-2026-TR",
+  "status": "Vigente al publicarse"
+ },
+ {
+  "id": "990d2c7112ec2c87",
+  "title": "389-2026-TR",
+  "date": "2026-12-15T05:00:00.000Z",
+  "category": "sst",
+  "source": "MTPE",
+  "sourceId": "mtpe-normas",
+  "primary": true,
+  "summary": "Se aprueban las modificaciones al contenido de carácter técnico-operativo de la Política Nacional de Seguridad y Salud en el Trabajo al 2030, aprobada por Decreto Supremo N.° 018-2021-TR, conforme al siguiente detalle:",
+  "url": "https://www.gob.pe/institucion/mtpe/normas-legales/8943041-389-2026-tr",
+  "firstSeen": "2026-12-16T20:08:14.951Z",
+  "normType": "Decreto Supremo",
+  "normNumber": "389-2026-TR",
+  "status": "Vigente al publicarse"
+ },
+ {
   "id": "fdadb5230ae8d9fc",
   "title": "Navidad 2026 en Perú: ¿cuánto te corresponde cobrar si trabajas el feriado del 25 de diciembre?",
   "date": "2026-12-15T04:06:40.000Z",
@@ -199,6 +583,42 @@
   "summary": "Consulte la fuente original para el detalle.",
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcWl4bUpyNDcySXk2SDJoUkY5aThDTGY2VmFPUExrMTBGVE80QVc2UXhMYTJhZ1FJRXpMbHFRV1dGZFVxM0U1SUhPamNzNnpTZ2s0NzhIWW96WU1sUXF6SDM2bkJTTFR0WFZNOVFFOW9ZNXBwT2t3TUJiVXRQekhIcTZ5Ty1qclNGOXRVVDBhX1QtWjF6djBOT3QyRVkya2RKYzNFdlFFekRkeWhjbXZIOG16S0dUZ2xpOFdHSUN3OVBjekg0OWF6MmxPd2ZVVHNX?oc=5",
   "firstSeen": "2026-12-15T08:15:37.381Z"
+ },
+ {
+  "id": "b440f5023ca0ade9",
+  "title": "Presidente del Congreso firma autógrafa que refuerza colaboración de autoridades con la PNP",
+  "date": "2026-12-15T00:32:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUTZTTVdIS29ocUpubDkzT1ZrLUszWHR1SU1SRkpqWU01V05YTXN4MmpWc0duNTU0QVdBOW5SUTNuVEtvWUpxMlk5QXdKSmY5R01VZmdlTE9YUmVJeTZLN09mZUVVNEFHUkJCcmRuQ2JNT1pkT004SlVyaGd5Vnphc1ZVZXI3eS16MEpib29nY2NOd2owNjh0ZWJuTU9JdDlXeXFyQ2RkQkFaQUhUV0lKS2NTRlJoSFp1a21TLTJkYkJnakczckE?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "0f202d230961fdaa",
+  "title": "Navidad 2026: ¿cuánto dinero debes recibir si trabajas durante el feriado del 25 de diciembre?",
+  "date": "2026-12-14T19:19:00.000Z",
+  "category": "noticias",
+  "source": "Radiomar",
+  "sourceId": "prensa-laboral",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTFFBS2k2X2wzVkFXTEhIUUtxcjcxbGNST1FCX3U4eTM5TF9CendTbGcxdVJueHNoak5JRk1zLV9TdzFNRmNadXZzN1NWRTBnQUUwQ0s2VlhiUFBmRnR5cTA3MEtiYzJEUjVSWVNxSVdKUzUxcmxCT1BpN0RBZVBiVWVIMXQ5TTRKSUswRHpyYWw4cUZKZTAxNTE0MjJTWmQzZDlocGJ5ZVVVNkROcmZPdE5DUFV3Q2x0UVNDV1N5SnhWMjNHWVlVdnZoX0l5WjBpbXc?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "6fef999ba6e8fcaf",
+  "title": "Midis fortalece la gestión de la información social para la toma de decisiones del Estado",
+  "date": "2026-12-14T19:15:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWWVidzc4TGlsdEJWTDJ4QU9ueGdLTmJRUzFDekF0Mkp5c19KaE95aXNZa1E0YTV6X3I4aHZSUGVmUm9acXAzZmI4T3gwSFdmR0V4Z0NwYTNDX0pKenpwZmttdGE0aEd0TjIxRUtHLU4wdGhXdUJ4QkxDTWlnSklLUXoyLW9mejdub3RPTW5ROUpRUUNRaUZGSmVRa3NsQVIyUGhaYU9YYkg5ekg1MjFHOE9wNFZtN0NlZkM4dm5sU3I0OHc?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "6be3fd0952900365",
@@ -237,6 +657,18 @@
   "firstSeen": "2026-12-15T08:15:37.381Z"
  },
  {
+  "id": "c4b39fc195241b54",
+  "title": "Bono de S/ 200 para conductores de mototaxis y otros vehículos menores: ¿quiénes pueden recibirlo?",
+  "date": "2026-12-14T14:36:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUVMzQWlYYUV0M0ZOQUx3Q2RWNHdMMDhLMFNVSF8zSHdTTFdVRE41WmpaS0ZwOXVkeE9wMWZ6S0ZiQ1BBR0VDQ1R1Q01Ic0JOcUVaejRnUzg5ZHFSWnVBdzhVamQ3SDlScmdmczhoaWpFUlUtcW44T1U1bFFZV3BPLTJtckVYTWFZYWt5TDZCd2lsU3YtZXZDdl9CMTRiRWl2N0xhWHhfSUFFY0FDdC1LS0VQQVZTaXkyWFJjNnVFY1J2aWxZdWxseEZn?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
   "id": "cec4c21b7154b89d",
   "title": "Sunafil en tu cole: Más de 7 mil alumnos fueron informados sobre los derechos laborales de los adolescentes en edad de trabajar",
   "date": "2026-12-14T13:00:00.000Z",
@@ -247,6 +679,30 @@
   "summary": "Un total de 7 391 estudiantes de tercero, cuarto y quinto año de secundaria participaron en la estrategia “Sunafil en tu Cole”, durante el año 2026.",
   "url": "https://www.gob.pe/institucion/sunafil/noticias/1486821-sunafil-en-tu-cole-mas-de-7-mil-alumnos-fueron-informados-sobre-los-derechos-laborales-de-los-adolescentes-en-edad-de-trabajar",
   "firstSeen": "2026-12-15T08:15:37.381Z"
+ },
+ {
+  "id": "f8003ef96ca4fb19",
+  "title": "FAP y Marina refuerzan \"puentes aéreos\" para trasladar a pacientes que necesitan atención médica",
+  "date": "2026-12-14T12:45:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZWtqZXFRS0NSSEloRUIyR29MbGlDZ2ZBQUdfQ05iSDg0NWY5Y0c4VEJiT1JiY0hTWFBIN2tvV3ZoNjhBRkJyY3ZVVU8xdUx3ZUZON2NjX1AxOWRZN3VvZC05SFNrQ3E2RjZncFhMRU00dldrUlJ6ZzQtc2tEeUFhOHFBRDFwM0tMY05jZUU1Rkp5TXFlaW53YzA0ODlnV1JJb1lsNWNyaFI0VFBXZGcwSjd0UEFkY1Nhc2FVR1V5cTRnckF5dUxxLS1n?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "60b2dded845decbc",
+  "title": "Más de 22,000 postulantes para ingresar a los COAR",
+  "date": "2026-12-14T12:18:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVGM2d0VjZndUTmh5bHZ0T2IwOV9TMEtGRENRV2wycmtzSkd2ZTRxV1p2WG5Id1ZBR25nb1JPamV2NFVHNkZBWEpSQmhpcWFQSEh6dVhaZm11b09zVDZSV2JFWE95S2VlU0NhcTJ3UEhwQlNmenAyZlpMcFUzYldUc0tBQ19fZjhrTUNQMnhB?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "6610cbd6641819fe",
@@ -396,6 +852,18 @@
   "status": "Vigente al publicarse"
  },
  {
+  "id": "7ac7fd44a58e9197",
+  "title": "Alianza Lima en la gloria: así se proclamó campeón nacional ante Universitario",
+  "date": "2026-12-14T02:06:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZkNIeEFfU0VrOF8tN2FKS05tbHd4SE1vOGtlUnUwMHJWbE44dldjSENUT2Vhd0Qzc1JTVk1DbDEzMW9zTFBqQW95ajQ2NjhDSEZPaDEzdWVHMEpPUU5QN1V0NEI3RUVWY2o3eXRNTkUxNTcta0ticHFZWGE0V1dzbFExcUFmQ1lRN1hoWEE4ZnQtZnU5Y2prWUhucm9xQzRKMWpickI2WFNOdWxMRkxzRGhsdw?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
   "id": "b0986015c81ebff0",
   "title": "Ministro Sheput: “Estamos actuando para que El Niño no se convierta en una crisis de empleo”",
   "date": "2026-12-13T17:57:00.000Z",
@@ -454,6 +922,18 @@
   "summary": "Consulte la fuente original para el detalle.",
   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWUxxbDJkT0stY3Y1ZnVERVA1bmcxWFZfbGZqVXdlUDNieFphd0hHMmxBRzBMSEJsTjhQWE5ySmNueG9DclhUbnJrckUzTGJhcWwwV3VFek54S0FnLVEwQnJiMzdZS015cmRtMzl2MlMtMjJyVUxvUWVNN1RfekRUcldHWUI5MHZOZWVIVzBWQmx5elRyaUF4Tl9jQWxRdEtfM3ZmSF9wOGdwZ21KUmVGQnR3WXNLaUFJRWlLZlk4Umx5b0hIejNlYUlPTGdrX2dEcnI0VmNiRdIB8gFBVV95cUxNMHpvRWtZZWFqOGtURzdtdlRGcHRTS1JzRVM4b0pSRXl1Y3BYM005cE9iUzRrMkp5SGJBcmVacE80RlFiZVhwQ3lISERCZVJQYU9ZLUkwVncycHhGcUFWM3d4Sy10VFJpMG4zcTFrQTRMWWhvMmczYzN3TzhkNlVsYVBJY0pVeEJzNzFfRTZWSHJuQzNxRlhEQ2ExcjJiVzViTXRqd3hfN2YwaXN6YlpVcHhXWmhUV1NxeDI1N19ScTFiMmNac1pkQ05NSHliYmNKckF4RG5mLVk2UkhVRURvdmphaGkyYmtzZ2hjSmVpS3VLUQ?oc=5",
   "firstSeen": "2026-12-14T02:19:22.519Z"
+ },
+ {
+  "id": "2b7d6eb17d67efde",
+  "title": "Refuerzan el control y la seguridad en los penales",
+  "date": "2026-12-13T10:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSEswXzVZck54TzZlNE1DY3dsNTNTUjl3N21Lei1DTG9IZGtpTzVmWlNlUlNucVhPMGp1YlVtTGtjRTJLOUxLMDNzSnVWQUp0YTk0QUpQVXpLMGUzVjVJek5CN1FXTTJpTGpyc19LckEwZkxkdHpnNUhqd0VodmxQLTJqLWtyRDZNajhRVWltYw?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "b82980c538374c69",
@@ -1078,6 +1558,18 @@
   "summary": "• El MTPE y el Poder Judicial prevén firmar en la segunda quincena de diciembre la renovación del convenio que permitirá incluir nuevamente los antecedentes penales en el CUL, para postular a un empleo sin trámites ni pagos adicionales. Lima, 8 de diciembre de 2026.",
   "url": "https://www.gob.pe/institucion/mtpe/noticias/1485708-emision-de-certificados-laborales-gratuitos-supera-en-7-4-el-total-de-2025-y-alcanzaria-los-8-2-millones-este-ano",
   "firstSeen": "2026-12-08T22:11:55.948Z"
+ },
+ {
+  "id": "9036b197975a0552",
+  "title": "Gratificación por Navidad 2026: empresas tienen HASTA HOY para pagar a sus trabajadores",
+  "date": "2026-12-08T08:00:00.000Z",
+  "category": "noticias",
+  "source": "Perú 21",
+  "sourceId": "prensa-laboral",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTUgydTBxRkJwZEh2TFU5ZGZ0T1hTd2tMcDkta2xmai12OW16MFpjMzdRVmdhYmtjMzhmWXJicEVUcUNVVHNRemkzd0lYLXJpbjIyZ2RKdGpBeU9YQnRqdkg2MXdBbUFCSUlyc0hHbHdHNld4XzJJM2hIdUVOX25UOHc2MHB2eHoxLW9VUENwaEI4Y3p3UWdJZA?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "c44c14e4f63fc94d",
@@ -2031,6 +2523,30 @@
   "firstSeen": "2026-12-16T04:55:47.157Z"
  },
  {
+  "id": "f46ed5762a7874a1",
+  "title": "Bonos ante El Niño: S/ 200 para personas en situación de pobreza y S/ 500 para familias damnificadas",
+  "date": "2026-12-03T08:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbXJCVGdsc2pOZU1nZDExaXBTVlhXWFNuMndGZUk2YjFPSHdOaksyVjdhclFuNjk4UjB0dmZwcXJuVjZIaVJCbUJ3dWlSLTVaY2Fmek5jNVB5N3p5TUgyV2dSbzdZTjdnYjZERWF2dGlDdE1fQ001UEcxRHdTdGNtX2doWEF4SlFFVlg0NWozOEtmRGRlVG9QZk9tQU1Ta0tsbmdfdHNOZGVjU1pFb1ZpN0dndzdBSDRNQkdvVVZldTIyNm1DcTVNWksxWHBqQQ?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "f1476c5637c57c28",
+  "title": "Bono preventivo de S/ 200 ante El Niño: conoce quiénes lo recibirán desde la tercera semana de diciembre",
+  "date": "2026-12-03T08:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUXNfOEdWdEJOOGRrZGpnOTl2aG1kTG9XX21YV2NSM1BHRDJ1YnFwVWZSYlBYWUczUjNBRFBxWEFhVXNWQV94ZzI2dm9nOHN6ZW1UVzNRenRsZ1ZxWGZGR3hUM296TXJjY0tYMkM5LUc5d1RFMnlhdUNKTDBTNTdERURlVmwyLTVLb3NaVHd6S01DZ2RCMjdmRlVQNm9LalRveThGTVNNZTBhSWRjbl9RbVpESlpHdGhzMDdIV2l2MHgwVDl1YzQybC15a1ctRERYWDBFUA?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
   "id": "1ab26d801e6749d8",
   "title": "000460-2026-MTPE-4-12",
   "date": "2026-12-03T05:00:00.000Z",
@@ -2413,6 +2929,18 @@
   "summary": "Consulte la fuente original para el detalle.",
   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTWhiWmRySXdnbzFjU1JWUjZKT2dBWG1Md3lWMlFyQkpNd05sOFRhOHBnelh3UmhGcjhtM3A4TXRNTFRncnlmTUd3TEstbjVxbFpUVjlXMmFsM3RqZjk0dWNFSGhQRWxJWlVzdHRlb2VqR2lOci1rNWJyNXEwU3J3eW5nUEJCMXpwcnBockg2SXdzVUlIRkZTck5lcFkxNHoxcjVmWi1pMTEwdk1EUTk3T0xhR1BWclM1MXhOZFNWSENPTUswTlg0d0pGLUhPcENkaXF6VHhtQ3dXZ9IB9AFBVV95cUxPOEdIY0hPTFE0MVlVTTRrdjhVUjM3UVpVUXBjb1VWMFZESEZBR2Mtb1dmYVVveUVtOEZ2d0FyUnUyUEtrMm44Rnh2Zlg1NTBYa05MeTI1amw4cXBxRnpSRTV3bzdKcGdhUVctejZ2WHBOUF9CZjFPaU44R05Od0JjVTc4bk9PMlBtTkZOeHZnT0d5WFRXM011akEyeUNJdnhVQklnZ2c0ekxWN3RwWTlvLUFxLWhVZjhHaEdvcHRTSXVDRjd3c2tqM2xVUmUtUVFzWkg4dTdRdXdFUUY3dENLdF9ZbEZMSkZYUlh6d3NYTHE2eEkt?oc=5",
   "firstSeen": "2026-12-15T08:15:37.381Z"
+ },
+ {
+  "id": "af9cf5d4603de6d8",
+  "title": "Usuarios de Pensión 65 recibirán pago de S/ 700",
+  "date": "2026-12-02T08:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYWlMd3VGRmszX1Z1blZNNmszQTNDUGdQSzFaTkIwdThEWE9yX0lUck5hT2kweXNvaHh0VmtwZXZVREdMVnZjeGZ6VTV2VDNjRjkwRWRJbURycXBmNmpGTjJiOFhMcFdqM2o1UzgzZURleGkwMTZjTGgzQ3JuRWJyZ2RkTW93SlppTHc?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "7aaa6c2467771bed",
@@ -2898,6 +3426,18 @@
   "firstSeen": "2026-12-03T13:05:16.214Z"
  },
  {
+  "id": "75ad510d0d280548",
+  "title": "Dos empresas afrontan procesos por deudas ante Indecopi: ¿cuáles son y qué pasará con ellas?",
+  "date": "2026-11-30T08:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV1RSOWNxSDkyTHlwc0xiUnVjSGgtdjdZRDBBRTc3RDdSRFkydVBfZU9aM1pTajhTZDcybnZpUWdqTlFaMnNja3dfUjFaSzdyOFEza3kybGthUDVEVXlrdkxjQkN3ay15M21zT243SzZna0xmTkxpR0gxOGpoZmRpU1JhbnE1SkRTc2tFeWd5ZXNRV25EclpSMTlhT3dHQ2ZyVDJBamN5RTh3MmZfRTRNMDYtZ3duSExwS3FldjdFaEhJZW8?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
   "id": "11539b4f81b964d7",
   "title": "000065-2026-TR-SG",
   "date": "2026-11-30T05:00:00.000Z",
@@ -3205,6 +3745,18 @@
   "summary": "Consulte la fuente original para el detalle.",
   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tTHBCSHduUnhtYWJ5MDNfZEFoaFEya092c0hRNHRnZ3RXVnRvMDg1WmJhX3Q2em83ZzVrQTRwVFJzM2hLb19CSFdRWlAxV0pod1NvMWFwYXhjSVJ1TTFpQ3RSMXFIZw?oc=5",
   "firstSeen": "2026-11-29T18:59:08.000Z"
+ },
+ {
+  "id": "6fa0f4c7598587a9",
+  "title": "Jubilados de la ONP recibirán bono de S/ 200 y gratificación navideña: ¿quiénes acceden?",
+  "date": "2026-11-27T08:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcVpzSWEzUjEtZXpXamU1MDBOYWFfaE9xVk9ieFlIWVFQeVVkU1pmQ19DUk1GSkFKM0R4X2dPdHhBeXdVVHlKTWNXWlZ5bjZjNjJqcHhYVzdrQWtYOFR0SXJTd3NpUXFUTGxHV0gxcWMtNmZrS2xzTTNUc2pIRjRONDVoOWdHMzJSWTdaSnNHTEFjYlA3VVk5bmY2Q1c5XzR2RXJxVG9IUDFuNDI4eTl6Q1VSMUg5SWpBM2cxeA?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "3591de5533f88ab2",
@@ -3712,6 +4264,30 @@
   "normType": "Resolución Ministerial",
   "normNumber": null,
   "status": "Vigente al publicarse"
+ },
+ {
+  "id": "4dae31478f7eeb1b",
+  "title": "Mincetur coordina acciones para atender a prestadores turísticos afectados por oleajes en Tumbes",
+  "date": "2026-11-25T08:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQzMzT083S1JaMGc0ckNsTHU1YUNPc2Z6TGRweDZ2T1ZlcWhwbmJyQ1ZMYVpaT3FMWVNxSjdFNUwwSzJqNDRRc2Z6UTd0QjRic2s5VVM4Wk0xaWpSZW5Ta1FHYkRmdkgwckpmaWwwYmtMMEhCZldCYjJQY3ZtMk4yLWQxdjVONkpSakZLMDlzc2dsdlFOYkhIdkNCaTNEb0ZJTXItWmNNSm9JN0VIVnhkTkMycnpZUC1NZmFUWlRoTEJwNzVnXzVhWDR1ZjA?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "d50843b2fff0900d",
+  "title": "Amag: postulantes a jueces y fiscales ya pueden conocer resultados de prueba escrita",
+  "date": "2026-11-25T08:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWXZ0YW9jMl9tcDVuaTR4YzRkWWxieTFHZnUzOHdaT1N4RTRpRnpjSDlMZW1hUFI0VTBXZy1kQUV4UGJfcE1ONllzLXZQYklIR0l4ekFmbWFIS3BUY3YtRlAtUFFZX2FFSUxPRWFtR09SWHJWanNSOExSUUdKbEJpeE1tdm81RHJieGt6aHVtRVlfSklJa0NHMHEwRmp6X2E3MlBwZVZhMWphdU5nTFpxNVNJX01YMnYyZmlr?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "21518a311554048d",
@@ -4239,6 +4815,18 @@
   "firstSeen": "2026-11-23T22:26:08.145Z"
  },
  {
+  "id": "89fbef25e8acd675",
+  "title": "MEF recuerda que está prohibido aumentar los beneficios económicos del personal estatal",
+  "date": "2026-11-23T08:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOE9jdUd1UFFRZEtkWjZTaVdudVlWSDNGY21TbE5RVWdlWEl3NWhmN2x0aEJPSjZLdmNuQWxJZUhoQnFieERYSFE4X2w3ZTlxbjZLeU96M0ZNQnB1NlNTUE5MemRHUmFrbFczZ3lvRDJGaHBKOG41WmV3Nlh0OXlVTDRGQXJpYXNPNmxkdDRzQ3k4SjUzTTU0OFdHWGctNHhyemZqd19MdjVTcTJCR3BTMGt1RmxIUTI3a2YyQWY1bEE?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
   "id": "49ca321b976fb817",
   "title": "000444-2026-MTPE-4-12",
   "date": "2026-11-23T05:00:00.000Z",
@@ -4647,6 +5235,18 @@
   "firstSeen": "2026-11-22T18:12:17.925Z"
  },
  {
+  "id": "51abb8858c291a88",
+  "title": "Perú y Japón acuerdan fortalecer preparación frente a El Niño, promover inversiones y preservar el patrimonio cultural",
+  "date": "2026-11-20T08:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVDNVLTMzZ0JzeWRnTlFXbFlxTThQa1BFUFNQZS01TzZwYjRnbDkyQkpvWWFQRFJYNFRjemgwUUVZRW9iY2V2VmxFOEtUVmE0MVpWd09sLUZJNmlJQjNYQWFRSjFSQ1N1X0FvczFFREVHNnAzYmdtQVpheGNkZW9IXzkzZlI4LXY3WnhhM3Z0OXNHWXM5N3NBeFBJdFVsMlRrYm9Ka1c3RmdDVlN1SlNJNnVVSlhDdllUV09RSW42UHdYU3dpRFc5dXhJMFBCNUg5ZWt1Y09Ya2JpWmx5YUgzb1owOA?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
   "id": "885bc19c95b0a828",
   "title": "Designan Ejecutor Coactivo de la Unidad de Cobranza y Ejecución Coactiva de la Oficina de Administración de la SUNAFIL",
   "date": "2026-11-20T06:00:43.000Z",
@@ -4890,6 +5490,18 @@
   "firstSeen": "2026-11-19T19:20:09.142Z"
  },
  {
+  "id": "09d5c8b5ac775ffa",
+  "title": "Diciembre trae tres feriados y dos días consecutivos de descanso: conoce tus derechos laborales",
+  "date": "2026-11-19T08:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR0RxdWNZSDZMRDlvRXhXTG1FZmo0a19saDIwcnRWYTk5OVZrcVhPYnRlNUEycktNVUZhU1RyNlpLZXg3OU1mUjJwT01TRXpBWmFOX2k2bjlPTWRxV1Exb011NGlBLWJxRG9pSEJrcWhLZjNWcWUyLTQ1SUpwdXVhOUl0NnZJenhNYlh1SlVJOF81OXJsVGpYZGpfMUhTWWZsUHpVUEpfbXM3QlJkRHBfbmZSZkJDMkVybjdqV0FVZHV0Z05UallDTVRB?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
   "id": "e27560e79248c9d9",
   "title": "000439-2026-MTPE-4-12",
   "date": "2026-11-19T05:00:00.000Z",
@@ -5128,6 +5740,18 @@
   "summary": "Consulte la fuente original para el detalle.",
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMmZJYkdxRTZJTThIcmpnZ1JPUjdlTkxDNnJubnBSNWtiUm4wUmhaVWY1MzczYi1oNVB3RjM1WUFWOXRQUFR1Z1RxYjNKTnFyYVZkdm1xWTBhWVljN3QzVkxuTk5fUk9TR3dHc0VJVHpLVFBLNUdTQVpIT3RIcFF4NkJydnM5Tk5wN0t1amFpTkxXemxsX0R6SXM0cmFNT0tENm1GMmU4dk9sYzBxZVJFcFYySlhIczNVR3dMVQ?oc=5",
   "firstSeen": "2026-12-15T08:15:37.381Z"
+ },
+ {
+  "id": "f3c0c4cbacf80876",
+  "title": "Ministro Astudillo garantiza pago de bonos al personal policial por más de S/ 450 millones en noviembre",
+  "date": "2026-11-18T08:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZmw1ZTVmaG1xcVhjNVdSLUlBS3NOY2xGV3NCN2Etb1pEckhWWEtOQVJhYXU2VDhwMk9JX2o3bFBsdXBmc0JjYXdBbjl0UUtLazBMZDU1bUF2Yll2XzVnMzVRNnRaNVZtSGM1TDh1M2NNdjlCSmU3VmJEWTlWT3NqT2xMdXBlWUVZdlFRcXRudG5NTjZBZjF6RzJMZEctWWlLZ0hlZ09VZXVfbVExc1V3bnRjaV83N3lGNHdIYlA3ZVVSTjVKdmUzUUJtQW1OcG1reGdYTg?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "a30d7ef937999447",
@@ -5901,6 +6525,30 @@
   "firstSeen": "2026-11-12T18:40:53.228Z"
  },
  {
+  "id": "0fcd4737a4aa654a",
+  "title": "¿Dónde se instalarán las mesas de votación de la segunda elección regional 2026? Léelo aquí",
+  "date": "2026-11-12T08:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSVotMDlENWl4NmR3LTltMnRZVU5ackxrdDRJU3VDN3RVOEU2T1dPVHNIQUc0WXRsLThFck9jZW5UZFBkSWpjc3cwRnJFNEljVDI3bll6UmhVUVdaSGNETWlQSXU0UC0ya2JxVFRUd05QZEpjaTcwX1FkeUVubGJKbWpYbVlpdlVsQjRXaDlhNFBQMkFGWlJJZDI0Vm5aOTQzYTFBUU5XcVlJdVVNeE1zQmp0MmFRWDdvclNWYnNXaFpEYjg?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "b5f23d540cf1fad1",
+  "title": "Papa León XIV a obispos del Perú: \"No dejen de caminar con el pueblo\" [video]",
+  "date": "2026-11-12T08:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTUxlVUJnaWFWOTRleFJkY2RrZTBWYW5sdmhVa25PMGw3S0pZNEdvZ19yR0Q3VkRDNUFNSHB1SEpwa3dNM3RqekNmMkJyVjB1NkRMTjYxREFXbnZtSWRGOEVqUGpqV1UtTVFrd0hEREhQSkZyLUhYRzM2QnlhalVCMmt1Qmp3T2dfMU5RbVNpcUZPaU8wWEJFTDVFZ0x2d0dWeXpKeTdPZjdJdkk0?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
   "id": "3af7139a4aab377e",
   "title": "EL TRABAJO EN EL HOGAR TAMBIÉN TIENE DERECHOS",
   "date": "2026-11-12T05:08:00.000Z",
@@ -6055,6 +6703,18 @@
   "normType": "Decreto Supremo",
   "normNumber": "002-2023-TR",
   "status": "Vigente al publicarse"
+ },
+ {
+  "id": "34c517c8085b749c",
+  "title": "Bienvenido a casa, santo padre",
+  "date": "2026-11-11T08:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lMmRKY0NBRUVUMHhnQWFTNEpDeUVRS1JjSlhKOWQ2Q0ZpOVNJYVdYbHEzUnhEd011SXhMWEpmbTQ2aFZmdXlQZ21CVUowQWhtX2xfSlFIOE1sZmx5cFVMM0Q2UFFMVkJhbGRLTlVQQVZmbzg?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "9d5eac11fcb243d7",
@@ -6403,6 +7063,30 @@
   "summary": "- Hospital Perú brindó 73 000 prestaciones de salud en cinco regiones. EsSalud también aprobó el acompañamiento durante la hospitalización e inició las obras de modernización de Torre Trecca.",
   "url": "https://www.gob.pe/institucion/mtpe/noticias/1471599-ministro-sheput-en-primeros-100-dias-essalud-mejoro-el-abastecimiento-de-medicamentos-y-fortalecio-la-atencion-especializada-en-regiones",
   "firstSeen": "2026-11-10T18:27:50.768Z"
+ },
+ {
+  "id": "03a2cfd2c349c6f5",
+  "title": "El Niño y la continuidad de las empresas",
+  "date": "2026-11-09T08:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObmVsMEhiTGdDWnNocXFqRTRmaGV2TWNzdUFzc1h6amZEa0ZMOHJ4a1QycTVJZDYxNDE1d25obUNsQmViNmhWQmdxanZPSHFFVk9WTUZZWUtMdjRNOENDOGZlTzQzdW5oU3p5Q1QyX0hyMjRnVldhcW45UmwySldqaEJn?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "f805df956fd96b64",
+  "title": "Extorsión, sicariato y ciberdelincuencia: conoce los nuevos delitos y sanciones del D. Leg. 1744",
+  "date": "2026-11-09T08:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVUxTSnA4YzNjSHU0OUs0djNJSzNzNTVwckZMdHNua0xPR2I3LU12cTlTTUxVOFZHdW9DeFFtZ1ZiTzBhY2QyVEVWSEVjdlhFZHZWaEUweUJrZ0FnRk5USVpUYVp1aXR4eUt4QllGYm82eUswTXVtZXhKU05ZY0JoRmQ3MnQzelNtOGxHR1MxQzlZZkxSQU5acWhDV3VVdU9SOUFRMkxmWDNzRThMcnUwck13WFpfMmhocUlUb20tem45VHhuMWFJ?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "1bc51be2c66098c3",
@@ -6847,6 +7531,18 @@
   "summary": "Consulte la fuente original para el detalle.",
   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNGY1LXJCR3lVakZ3TjNUUVJrRzJfN3d4bXY0MnF4RDUyWjRsdjZva2oxRlRYYk1jcHh3OU9fZjJKLVNtbS1QaGpNelFKeWVuZjV1bVhUME9pcTNwb1d0enRhSkpNbklKYlp5d09OUmYwdnhrTmI1WmxpMDVibUkxeVNaYWV3WXJNNndGMm1wMDdjZUlHMTE3M0F0bGlvWFZLbUEzNFA3Q0otV1dLZE9iR3RlOEhYU29qbDRDMUg4RDZBbU93c2RjVnU2V3l6Q0tneTlrRnNtS2pLTXVVb0JZZkxkZjdxZGdrWTRMMlE3TFJMQQ?oc=5",
   "firstSeen": "2026-11-17T19:35:16.930Z"
+ },
+ {
+  "id": "5ac531a91dfac293",
+  "title": "Visita del papa León XIV generará movimiento económico de S/ 300 millones",
+  "date": "2026-11-05T08:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUs4WVpKOGZJVVhXcktBV1gwanpSWVpyR0xzR0M1N0RkYzc1YTNpVE8wS2UtUzZkd0E4eTZjbDl4WFdhOE5UX1d1enlscmdyemRLbkpWeGpyWHMzTU1hTW5GNEpIdDZBN0lNek14TGR2YVlvYWV3MTYxeEkyQmRuRGI5SlJ3aVlUNThSVmJUcGNIdmNiR1RweldEY09GTUk1eWRCZDVfM0V0SzVx?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "c8ecfe8062957fb5",
@@ -7629,6 +8325,18 @@
   "firstSeen": "2026-12-06T19:01:46.075Z"
  },
  {
+  "id": "28e27f256b9f60a8",
+  "title": "Elecciones en centros poblados: fiscalizadores del JNE supervisan jornada de votación",
+  "date": "2026-11-01T07:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZkE1WTg3RDVPUVRWV0x4VERUZ3ZIelVwa1NRZGNTY3ppcERWeVFVbmNSSk5PanNpTzFBRXZ0ZmZEWl9xTHlWTlVpR0I3UHVzSk5Kc013RHhFXzdRcm5JaGJ2elNsTVo0ekVmUkwxa2xEN3Z3akFSTmRMQzFzQWpPaUNDQ3NrZWl2NDlyc0tuRi1VRDB2aVBrRGFQUF8tMWRlbUVReFE5Y3lTa0taeUZacTlVQlFfQWxIY1hDcA?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
   "id": "3ce364d84b47edfc",
   "title": "341-2026-TR",
   "date": "2026-11-01T05:00:00.000Z",
@@ -7825,6 +8533,18 @@
   "summary": "Consulte la fuente original para el detalle.",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdUVuVE5lbTM0YkgxYU9oRldtRW1kNTFzbTN5dERCVm1URUJNSEVfMHJfX0tTZ2NjMWFMV25fczZvaUxMVkJkRGNSR0NuaEJNSmxHdkNWQ01tUkl0eExramZuMXVtRmw5M2RZYVFWNVRqdmhWTHhtSUNpTG9iRmd1YjF5UzBLamFkVThsNkhEb0ozOFp0ZFp4NHljckI2SDc2Y1pkSFVuSW42eVNrN1EwWUJoSkUtWlZaSllQNkwzMkpaalFZd1pj?oc=5",
   "firstSeen": "2026-11-09T21:16:39.166Z"
+ },
+ {
+  "id": "dc3887f928039a1a",
+  "title": "Netanyahu gana elecciones, pero no logra mayoría",
+  "date": "2026-10-30T07:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWFNURWxmTVQxQlUtTjRXRWpfalJ6c2tuN1hmU1pGT3Joa1g4TzNDSUx1enp3QnpQUzdkS2F0RGt3YlA3Y0VCeGxqTjlNZWJPWDg0d0tNU1ZVNVVRc1BsdDlhY0psNjlmR3NHMEdEVlBBVXJkYmYtdTJyZ1dUS2I0WmtHc0xUR3BtTzJr?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "762e3c29832c1cfe",
@@ -8226,6 +8946,30 @@
   "firstSeen": "2026-10-29T17:18:09.952Z"
  },
  {
+  "id": "3fdaea9361fc218d",
+  "title": "Perú expresa solidaridad con España por trágico accidente de tren en Toledo",
+  "date": "2026-10-28T07:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTllGdjRTTlN2SVd1NHllNXU5dHhmLWIybjhkaUo4RWg3Ql9DVHJDeVI1UWxEaUVFZkZBNTRKM01STGJhcGd5Tmp6bjEzSlpKQ3FoVHhXZzZIZnQ4NW1DeVhRMVpQLU8wNk9oSDFVMEJ0anMxYU9yQVVCU05lZUU5eWVycUVlaC1jVVlUQkROZ0NoUkdjbmFPZ2hvYzlUaC1PR2QzLVktNFNOYXR3Rlg4QjlR?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "037296e0e5679c1e",
+  "title": "JNJ: Fiscalía debe profundizar investigación de presuntos actos de corrupción en nombramiento de magistrados",
+  "date": "2026-10-28T07:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMUx0UV83Ny10M3ZpU0NaR0pzdkwzQmlFOWhGR2QyMmx6MXhpWV9Kbjd3YThBd2VuR0VrVk1NTUtTNFM0cl9yYl95MFpGQjNCdXNEZ19GdUJvS0loMWJocVcydk9yVWVab2dmSWd1bTRqdHcxd2EzcGQtRjc3c2xaOXdmXzQzQ2daQzVSUFJRRXdvb3BQcndSRHNlU0I4ZjZPcmgzSmdWS0hVUzk1eENWVkhOMTRRaUYtcjVRT01qUmNUeEZIdy1CY0dQUWIwRXBpUVFWajVzRG5yYUNSUUpHQQ?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
   "id": "5e9f816066d404cb",
   "title": "000018-2026-MTPE-3",
   "date": "2026-10-28T05:00:00.000Z",
@@ -8383,6 +9127,18 @@
   "summary": "Consulte la fuente original para el detalle.",
   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTEdSRjRCb19YMVRMWHUxcUJoSGN4WXgxRm9mckIxdTRiTEYtNWw0NlJwR0cxN0UyZFVhMUlCLVBKNXhIcVN1R29wdWxBUl9XQTVWaVA4RVRQVzlnYl8weXFMTklJTUZTelVYU3pheEJlRWJDODF1LTFjaWRkQ1Z3SldyWUw0cnU3WHNQdFg0SnlrQWRsdDNrQ213RWRWTVJyNVhrQ0hmY2pBbkZad0h0WkdjbUlBbHZsOFctOUlVZW5IaUVaanhJbFJaWUh4Vlk3WEVsTUNBa3pzd2hHVmQxWDZtbG9NeFdDeUNJ0gGGAkFVX3lxTE5pV21QWXV2cnRCbm1PT0VIRVlWcWNnZ2p0WFl3UlYyMjJZS2NmQXJhcXZMcEVhMy1DNFA0d1hZMHUzOWh1MEF5MVN0cXpZWk5kOUtuUjB1eXRWY3VpekQ3YWhZeDRkcmxMbnRneFhQWFpSMklJWmlUNFZBd3ZzNE1yRmc3SnE1Nnl3a1psTU5OSktrMC03ZW5sYmNfdXVGalpyVFZZcWpCZV9hdDkzNkFFTUJoY3JaQjRYZk1GdmliZ0lkbnM3WWR0UERYR2pTRXFzTFE1eVJ1MlozOGJiU0pJb3VwanByU2x5Qm1kQTRYQXpwZUh0Q1MtUkhFb3pzczFCZjczeEE?oc=5",
   "firstSeen": "2026-10-27T16:11:05.908Z"
+ },
+ {
+  "id": "b8de3e6285f3351b",
+  "title": "Presidenta Fujimori: S/ 6,000 millones se destinarán a construir colegios en 2027",
+  "date": "2026-10-27T07:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeEJsRnVkbUFMbnRBT01UcnhIZUx2Q2RKeGU5WndzVXpQQzJtazNxRzF5MDQzYVFveS1rb25hM25DN1NaRkNEekJMYzRGRkcyd3VkcnVhV3dkLXFldFNzbnJWNGNjTk5QZGJsb0Y1OHJ2bXJjcHVIR0liRDhQbmhQaV84bDN4bzlzYmlMMFlZc09mdFNVMEltODN3R1dtYWJTNnI1cVRPbTBfcUl5d0syTXpkdWc?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "0fce40678580019e",
@@ -8617,6 +9373,18 @@
   "summary": "Consulte la fuente original para el detalle.",
   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNM0FhdmJLdFVhMUdtNFhHTzJycE5vaGNlemZhMW8tSTFfYkZ1b1I0X1ptY2VGaWhnZGxmeTNzdV9pVmtZaFRTekNFNjJWVWY4Yk5QWU1mYkpXMThBUXMwcjItWkEwRV9jY2xwNG1zWmdKaFFFZFdvVWh2Yk55Q1JJcFF4bnZXUmhUdWdIWE1IdHNMQWR1aUxzdnhBZ2ZaUDBsakJRUktBWVJpemlLN05qMHdZZ0g3MnNraFhPbnpBNmdxMFd0RWltMERIbFdpWElnb19raWZxNnZOOVNoZ2NWUTdHeFZGd3dYZXZiT0pDWU80ODdKcVJfYmUwNU9MaEU4eWh2TjBoblJHa281Uk1rQTFiOFVBcllWNGJkaUtkalk5WkZOZTJoQ181S01oTkMyTGFPTmJXTHBxUzViaU0waGg4NWM0Zw?oc=5",
   "firstSeen": "2026-10-27T16:11:05.908Z"
+ },
+ {
+  "id": "c5e9b298d76ea3d9",
+  "title": "¿Vas a comprar un celular? Osiptel te brinda cinco consejos para evitar el bloqueo del equipo",
+  "date": "2026-10-26T07:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbUY2dzVrbTFrNU4zQnZCTk5TZUNzVndTZDE5LTJIUDVmamJ4M1I3V0J4aVBtenRSMVZoOVM5SW5IcDFKNXd4QlBhTk00QjZnd3NyOXE4eGxuVm9sTm1qVjYwTF82Wksyb0ZxSlR2dTRONlJiM2Y2cG5PNUJ6LXpZS1IzQ3hWeEc4T2pwMG1LV091ZXA3VXhDQm9tUmduWEFrX01md2RtM0N1dlNFX3Yyb2Y4alhrZnpHUTJUbjZxcDZuNktLU1E?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "d29d76088601aee9",
@@ -8854,6 +9622,18 @@
   "summary": "Consulte la fuente original para el detalle.",
   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTXpVUHlDY1VjcHRuQ1hCXzBURW9kX0FvY05NNFZBN2YyUlR4NXJVZ0MwaG84YTVsdUdjYTByZTlVYzNQQVFyWmk3bk03cXhMSnJlX0tKTE9aZ1EzbmlrSmg2NHdXSm5RTi1CcDVXd29MbngzQVBCaW9VdTZidGpVckF3aVM1MDg3MkhGUU43ZXE2SDlsTEg0M3p2OXV0cVhwQTlJcGtiVGtZaUhOZEVVRXA2alF0Tmh4?oc=5",
   "firstSeen": "2026-11-07T16:43:57.723Z"
+ },
+ {
+  "id": "a5781a6bdcb47ee7",
+  "title": "CTS de Noviembre: ¿quiénes la reciben? ¿cómo se calcula? ¿hasta cuándo se puede retirar?",
+  "date": "2026-10-25T07:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZUJJc0NRbFduUjJ4eTdzS2NLUGg0NVhLREY1cTVZdnRjTDJxVEZRR3NTcVN4N3VHQlBQUmZUM2ZJQXFkSzFMQ0Q5RTY0Qk1uQVNIbmVRejAzTUlTZGVURElQYzdXVWdqTHpHaTd5bnA4eGs3WlJGUm1xV28tcFBHR21PUmlLMlRIWEFsVXVVNXNIN2JWcUpmVHFRT19laWNVQXkxTnZQTi1uQ203YkVOVko1TXB0MVpRTEFlenFn?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "2a5ec007e619c5f3",
@@ -9219,6 +9999,42 @@
   "firstSeen": "2026-10-23T15:37:50.845Z"
  },
  {
+  "id": "9d644fc7e1b44707",
+  "title": "Visita papal al Perú: ¿qué reglas deben cumplir las empresas por los días no laborables?",
+  "date": "2026-10-23T07:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGpLYXBkQ0NEajlZWVpsd3dPc0pmS1d5V3I1WDZsblZ5ZElpeVJHMFJkXzViU3JfSGZZZ1A4QlE1UXNmNjNGTFFDd1ctT3ZHcTBxaUhFUWJjZ0VKUnRadEoyZFhveFNuOVYyRFlyTmcxaHdIaDVqa0VUZW5fV2x1Wmx3SFJORnUzcFAxWHZvc3lXQTFiZDBjYVhDMnNGZ05QV1YtcTRWalg5UU5pZkhLM015eHpqam0tcWxzWEFR?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "10ee028dab3b913b",
+  "title": "Visita del papa León XIV: declaran días no laborables en Lima y Callao el 11, 12 y 16 de noviembre",
+  "date": "2026-10-23T07:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdUNRaTlpVWtPQUx1S2FSX3g3Q0dFRHRVRmtvWWVGN0Vlc3VNZ0x6SDczV2RYMlRxTjMySVJhV20yWWVld1VLRVBtWUJsVkQ3c2Iyb3YxdFJVVWVnX0FNYzdUR0pLY1hXRFhXT0M2dFZMb1VIdjVvQ0w0N0pQRFBXR3RhSXRmb0xCR1lpdFc2QlJuODJJUkttT3FrMnFDTDdfWXNubXJzRDFkaHMzak10clJocWNMUy14X0dtSmY2ekVUNF92Qndtci1kV2tsdw?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "7ce91f991ac55153",
+  "title": "Conexiones a gas natural se duplicaron en cinco años",
+  "date": "2026-10-23T07:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQnY3M2t4eFdEQ0pkLW9pUXJtMmg1N3IwWl8tOThSQzJ4R01USi1rajFBZEVwQlY2cjJTWkg0Nm5FQlZBcURBTXVzMGtXanQzS084SnNFeHBOQ2s0X3MxMjBIZmlGZU5nc05vSEVlNWdjY01kZnpBMm1KQThfNkRxdnBTX3RjYnlXS19wYTQxN25QQQ?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
   "id": "4e33a88ae54efb60",
   "title": "335-2026-TR",
   "date": "2026-10-23T05:00:00.000Z",
@@ -9405,6 +10221,18 @@
   "status": "Vigente al publicarse"
  },
  {
+  "id": "1cc0642567476cd9",
+  "title": "Premier Galarreta: uso de inteligencia servirá para fortalecer lucha contra criminalidad",
+  "date": "2026-10-22T07:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQME15THI1XzB4Z2Z5UWEyemJaTVRzbWdTem92MmxLbzFCaVViQ19pS2k1N0FnOXlDZWsxc21EZ19YOVVIdGtDSGxKd2ZrYTNMWHdIY1ZzN0d6amdoOEVZMDh3SFhta1N5OWFhenVUcE82aTRkVUxROEJTNXhtWXJhcTVsRFh5aG5ZSlo1ZWhZSmdfOEstT1pmeTVJOFNfVHR2MGNMWU5qSTNIZTN1R3QxR1M5WVZ1al9wNFJVY3VfaWM0UQ?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
   "id": "e937a5d0b77464bf",
   "title": "000017-2026-MTPE-3",
   "date": "2026-10-22T05:00:00.000Z",
@@ -9564,6 +10392,18 @@
   "firstSeen": "2026-10-26T17:06:54.872Z"
  },
  {
+  "id": "9a9992a20cc9bebe",
+  "title": "Perú y Ecuador unen esfuerzos por la paz y la seguridad",
+  "date": "2026-10-21T07:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMUJyc3BxcDZSRE8xQjBybDBfa2VXcGQ3cU1mSmY2dG1leVpfTWlBWUpTamxqcFVNdC1Xa2JBZzRUQ0J3eXgyYXdlMVQ2ZHF1M2hFaGc0YW9OYUtWV3pUckRZZjFXS0FISWJaTnRTMDFGTHJ0Z2Ryd21EYV9pMHNVY2FtenpZTEFCQ1NqbS1KREZoSkczY1E?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
   "id": "09e77ebd7c84d5b7",
   "title": "391-2026-SUNAFIL-GG-OAD-UCEC",
   "date": "2026-10-21T05:00:00.000Z",
@@ -9685,6 +10525,30 @@
   "summary": "Consulte la fuente original para el detalle.",
   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44SGZMeGZaTG4xb2laTXlJOWhUYkhlMXFwc0ZVUi1WV01sMHZlYmlRZWR5c2Q5NjJxQXBNa04xSy1GQzI5UVJ5SW11ME9FamdlalR4OHljRDV5QU5tMHcwczFnWEthUQ?oc=5",
   "firstSeen": "2026-11-02T20:37:23.758Z"
+ },
+ {
+  "id": "3c680ee7775ab99c",
+  "title": "Peruanos en el exterior",
+  "date": "2026-10-20T07:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYaTFLaG9PZmptUjQ1UGI1Y3k0RFIwWkJsSDV6YnRfQ0g5UmxuN2NwcHE2NEZNd3pHY2Mxa0lkLUJhbVAzNDRHRW1MSXZHc1FkRXl6c3ZiTHdjWU9SWVQtVFRUdHJvaXdkb0Vz?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
+ },
+ {
+  "id": "80c24c70f0331daf",
+  "title": "Comando Unificado traslada a siete internos de alta peligrosidad tras labores de inteligencia",
+  "date": "2026-10-20T07:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUXZFdmp2a3NOY1hiUzJfUlZJbkpXdWNnZHYwcjhYNmFxVkNGX3NjTm5IdTEweEEwRlEzUXUyTlJLS2hXeFVzOUtzSTRsQWQ0YmhBYVpYVTFIWnQzY0UyYXZqZFA5WTRaRzRqaU44aVZhaE13dnFPMWRLY1hrNFBodkpjVjZQRDByQUxhbHdhei1KWms4NGxaQlpxOVRnQ28ySlM4Q1hLbHNmOVBHNkVPRTY5VzA1TlJ6Y3ZJMXJuMlBTNHRrRkx6bQ?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "9cf9245e844e72ae",
@@ -10060,6 +10924,18 @@
   "summary": "Has empezado a trabajar en el rubro de la construcción civil, pero desconoces cuánto te deben pagar. Eso es muy común en quienes se inician en este sector.",
   "url": "https://www.gob.pe/institucion/sunafil/noticias/1457102-inicias-como-trabajador-en-construccion-civil-y-no-sabes-cuanto-te-deben-pagar-la-sunafil-te-brinda-los-montos-que-te-corresponden",
   "firstSeen": "2026-10-18T14:17:09.042Z"
+ },
+ {
+  "id": "acd45de6ffc495f9",
+  "title": "Perú y México impulsan el fortalecimiento de su relación bilateral",
+  "date": "2026-10-18T07:00:00.000Z",
+  "category": "noticias",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSGdzS2RXeFlNUUFXTWJ4RGZKZktJNGVNdmxLaFFvRWNGcTBuejN3dU8ybWIzSzhnWk42QzlIbXVQZGIyeVhkVlZydHZHQ01uN1hTRTQ2Z1JMZWlzbzJUbWhUMzdNSHp2NmNzeV9aV1JuVHdKTTBIQWt5RjdvNXM1VmpQT083VzZNQWtOVzlIY1F4blphTlpsbFpyb1l0RTIxbTR6Zw?oc=5",
+  "firstSeen": "2026-12-16T20:08:14.951Z"
  },
  {
   "id": "dd2a28a562e29775",
