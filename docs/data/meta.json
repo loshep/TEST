@@ -1,35 +1,35 @@
 {
- "lastUpdate": "2026-12-28T21:20:15.555Z",
- "added": 20,
- "total": 1417,
+ "lastUpdate": "2026-12-29T18:29:30.146Z",
+ "added": 7,
+ "total": 1424,
  "sources": [
   {
    "id": "mtpe-noticias",
    "name": "MTPE",
    "ok": true,
    "found": 25,
-   "added": 3
+   "added": 1
   },
   {
    "id": "mtpe-normas",
    "name": "MTPE",
    "ok": true,
    "found": 24,
-   "added": 5
+   "added": 2
   },
   {
    "id": "sunafil-noticias",
    "name": "SUNAFIL",
    "ok": true,
    "found": 25,
-   "added": 0
+   "added": 1
   },
   {
    "id": "sunafil-normas",
    "name": "SUNAFIL",
    "ok": true,
    "found": 25,
-   "added": 6
+   "added": 2
   },
   {
    "id": "sunat-noticias",
@@ -49,14 +49,14 @@
    "id": "elperuano-sst",
    "name": "El Peruano",
    "ok": true,
-   "found": 54,
-   "added": 0
+   "found": 55,
+   "added": 1
   },
   {
    "id": "conasst",
    "name": "Consejo Nacional de SST (CONASST)",
    "ok": true,
-   "found": 2,
+   "found": 1,
    "added": 0
   },
   {
@@ -64,7 +64,7 @@
    "name": "Prensa (Google Noticias)",
    "ok": true,
    "found": 62,
-   "added": 6
+   "added": 0
   }
  ]
 }

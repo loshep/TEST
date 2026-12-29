@@ -1,5 +1,41 @@
 [
  {
+  "id": "601b51448d699424",
+  "title": "¿Sufriste un accidente laboral? Conoce cómo Sunafil fiscaliza el cumplimiento de las normas de seguridad",
+  "date": "2026-12-29T16:01:00.000Z",
+  "category": "sst",
+  "source": "El Peruano",
+  "sourceId": "elperuano-sst",
+  "primary": false,
+  "summary": "Consulte la fuente original para el detalle.",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYUI0bWVoT3JVTUNualNvc2FjX203TTZ3ZlBiU1lNajM1UEZjbFF6Y1NnVG1jdlVUTlN4YW9SVXg4U3pvTnJBWTJQVE80NVVLTjJGbnJyeDhkS0hmY1hpNU8zYUlQaUdrbXhHWEV0cy1NZkk3d1hrajJTcHRrZXNYQ3FjVG1Ed1BvblFNU2VPQ0Q5S1RsUUpfckIxQlRSREtFNlQtSVd0VnhjNG14WkVhT25UbmhWRVJaUmNvdU05dUxsdzBYNXJVYmxEVi1rMGRvMTRobQ?oc=5",
+  "firstSeen": "2026-12-29T18:29:30.146Z"
+ },
+ {
+  "id": "748783471fc35d92",
+  "title": "1780 inspecciones por accidentes de trabajo efectuó la Sunafil entre enero y la primera quincena de diciembre de 2026",
+  "date": "2026-12-29T15:15:00.000Z",
+  "category": "sst",
+  "source": "SUNAFIL",
+  "sourceId": "sunafil-noticias",
+  "primary": true,
+  "summary": "Un total de 1780 inspecciones realizó la Superintendencia Nacional de Fiscalización Laboral (Sunafil), a nivel nacional, vinculadas con accidentes de trabajo registrados entre enero y la primera quincena de diciembre.",
+  "url": "https://www.gob.pe/institucion/sunafil/noticias/1492779-1780-inspecciones-por-accidentes-de-trabajo-efectuo-la-sunafil-entre-enero-y-la-primera-quincena-de-diciembre-de-2026",
+  "firstSeen": "2026-12-29T18:29:30.146Z"
+ },
+ {
+  "id": "ea423f471c6e5efb",
+  "title": "MTPE suscribe más de 40 convenios para ampliar las oportunidades de empleo formal",
+  "date": "2026-12-29T13:59:00.000Z",
+  "category": "noticias",
+  "source": "MTPE",
+  "sourceId": "mtpe-noticias",
+  "primary": true,
+  "summary": "* El trabajo conjunto con empresas, gremios e instituciones educativas busca preparar a los trabajadores para los puestos que demandan las actividades productivas y ampliar las oportunidades laborales en las regiones.",
+  "url": "https://www.gob.pe/institucion/mtpe/noticias/1492747-mtpe-suscribe-mas-de-40-convenios-para-ampliar-las-oportunidades-de-empleo-formal",
+  "firstSeen": "2026-12-29T18:29:30.146Z"
+ },
+ {
   "id": "7c76c8b60a7ba04e",
   "title": "Confundir dos órdenes de inspección relativas al mismo trabajador no exime al empleador de atender los requerimientos de cada una [Resolución 1574-2026-Sunafil/TFL-Primera Sala]",
   "date": "2026-12-28T16:35:30.000Z",
@@ -558,6 +594,21 @@
   "status": "Vigente al publicarse"
  },
  {
+  "id": "03c0646df4c00aa2",
+  "title": "1138-2026-SUNAFIL-GG-ORH",
+  "date": "2026-12-24T05:00:00.000Z",
+  "category": "legislacion",
+  "source": "SUNAFIL",
+  "sourceId": "sunafil-normas",
+  "primary": true,
+  "summary": "Aprobar la actualización del Cuadro N.° 2 del Cuadro de Puestos de la Entidad – CPE de la Superintendencia Nacional de Fiscalización Laboral: Puestos del Régimen del Decreto Legislativo N.° 728, que como Anexo forma parte integrante de la presente Resolución Jefatural.",
+  "url": "https://www.gob.pe/institucion/sunafil/normas-legales/8981233-1138-2026-sunafil-gg-orh",
+  "firstSeen": "2026-12-29T18:29:30.146Z",
+  "normType": "Decreto Legislativo",
+  "normNumber": "1138-2026-SUNAFIL-GG-ORH",
+  "status": "Vigente al publicarse"
+ },
+ {
   "id": "d48305b17077f8fb",
   "title": "Teletrabajo: nuevo reglamento reforzará controles sin quitar derechos a trabajadores, dice MTPE",
   "date": "2026-12-23T22:45:00.000Z",
@@ -825,6 +876,21 @@
   "firstSeen": "2026-12-28T21:20:15.555Z",
   "normType": "Norma",
   "normNumber": "251-2026-SUNAFIL-GG",
+  "status": "Vigente al publicarse"
+ },
+ {
+  "id": "a3d6ca1f38ae4ab5",
+  "title": "252-2026-SUNAFIL-GG",
+  "date": "2026-12-23T05:00:00.000Z",
+  "category": "legislacion",
+  "source": "SUNAFIL",
+  "sourceId": "sunafil-normas",
+  "primary": true,
+  "summary": "Declarar procedente la solicitud presentada por la ex servidora MARYBELL CANDY ELGEGREN ZAVALAGA, a fin de que acceda al beneficio de defensa legal, en su calidad de ex Inspectora Auxiliar de la Intendencia Regional del Callao de la Superintendencia Nacional de Fiscalización Laboral – SUNAFIL, al…",
+  "url": "https://www.gob.pe/institucion/sunafil/normas-legales/8983160-252-2026-sunafil-gg",
+  "firstSeen": "2026-12-29T18:29:30.146Z",
+  "normType": "Norma",
+  "normNumber": "252-2026-SUNAFIL-GG",
   "status": "Vigente al publicarse"
  },
  {
@@ -1179,6 +1245,36 @@
   "firstSeen": "2026-12-24T17:31:31.375Z",
   "normType": "Norma",
   "normNumber": "0481-2026-MTPE-4-12",
+  "status": "Vigente al publicarse"
+ },
+ {
+  "id": "f5bd9b86ddef5998",
+  "title": "029-2026-TR",
+  "date": "2026-12-22T05:00:00.000Z",
+  "category": "legislacion",
+  "source": "MTPE",
+  "sourceId": "mtpe-normas",
+  "primary": true,
+  "summary": "Se autoriza la transferencia financiera del Programa de Empleo Temporal \"Llamkasun Perú\" a favor de treinta y cinco (35) gobiernos locales, con los cuales se han suscrito igual número de convenios con el objeto de financiar la ejecución de proyectos de inversión (PIR-10) en los distritos…",
+  "url": "https://www.gob.pe/institucion/mtpe/normas-legales/8984141-029-2026-tr",
+  "firstSeen": "2026-12-29T18:29:30.146Z",
+  "normType": "Norma",
+  "normNumber": "029-2026-TR",
+  "status": "Vigente al publicarse"
+ },
+ {
+  "id": "6000aa9f2dc1ad1b",
+  "title": "028-2026-TR",
+  "date": "2026-12-22T05:00:00.000Z",
+  "category": "legislacion",
+  "source": "MTPE",
+  "sourceId": "mtpe-normas",
+  "primary": true,
+  "summary": "Se autoriza la transferencia financiera del Programa de Empleo Temporal \"Llamkasun Perú\" a favor de doscientos cuarenta y dos (242) organismos ejecutores del sector público, con los cuales se han suscrito trescientos veintitrés (323) convenios con el objeto de financiar la ejecución de Actividades…",
+  "url": "https://www.gob.pe/institucion/mtpe/normas-legales/8984194-028-2026-tr",
+  "firstSeen": "2026-12-29T18:29:30.146Z",
+  "normType": "Norma",
+  "normNumber": "028-2026-TR",
   "status": "Vigente al publicarse"
  },
  {
